@@ -1,21 +1,43 @@
 # GemDoce-value
 
-初始 Gem/Doce 与 BCG 的五年确定性成本效用研究工具，采用中国卫生系统视角。研究对象是既往未接受 BCG 的高危非肌层浸润性膀胱癌患者，排除极高危疾病。完整界面可选中文或 English。切换语言会保留当前模型参数和结果。
+**[Open the calculator](https://poweroak.github.io/GemDoce-value/)** · 中文 / English
 
-This deterministic five-year cost–utility calculator compares initial intravesical Gem/Doce with BCG from the Chinese healthcare-system perspective. The modeled population includes BCG-naïve patients with high-risk non-muscle-invasive bladder cancer and excludes very-high-risk disease. The full interface is available in Chinese and English. Switching languages preserves the current model inputs and results.
+A companion calculator for our cost–utility study of intravesical gemcitabine–docetaxel versus BCG in BCG-naïve patients with high-risk non-muscle-invasive bladder cancer.
 
-从[概览](./#home)进入[运行模型](./#run-model)。[决策阈值](./#thresholds)提供药价阈值与条件 RC 两个子视图。运行模型的[指标定义与解读](./#run-model/interpretation)说明三项增量与所选 WTP 的关系。研究依据、比较情景与限制见[模型与来源](./#methods)。增量按每名治疗启动者计算，方向为 Gem/Doce 减 BCG。费用采用各来源报告年份的人民币金额，未统一调整至同一价格年份。
+The deterministic model estimates five-year costs and quality-adjusted life-years (QALYs) from the Chinese healthcare-system perspective. Patients at very high risk are excluded. Costs are reported in source-year CNY, without adjustment to a common price year.
 
-Start in [Overview](./#home) or [Run model](./#run-model). Explore [price and conditional RC thresholds](./#thresholds), open [Metric definitions and interpretation](./#run-model/interpretation) under the model results, or consult the [model and sources](./#methods). Differences are reported per person starting treatment and calculated as Gem/Doce minus BCG. Costs are expressed in CNY as reported in each source year, without adjustment to a common price year.
+The calculator allows changes to comparative evidence, BCG schedules, drug prices, willingness to pay and conditional probabilities of direct radical cystectomy after recurrence. Results include costs, QALYs, incremental net monetary benefit and decision thresholds.
 
-[联系作者 / Contact](./#methods/contact)
+Study methods, assumptions and references are described in [Model and sources](https://poweroak.github.io/GemDoce-value/#methods).
 
-## 本地预览 / Local preview
+## Contact
 
-在空白预览目录下新建 `GemDoce-value` 子目录，放入此静态包的全部文件。在其父目录运行以下命令。Place the files in a folder named `GemDoce-value` inside an empty preview directory. From its parent directory run
+Dr. Liliang Li  
+Daqing Oilfield General Hospital, China  
+[lllmed2006@gmail.com](mailto:lllmed2006@gmail.com)
+
+<details>
+<summary>中文简介</summary>
+
+本工具配套于我们的 Gem/Doce 与 BCG 成本效用研究，适用于 BCG 初治高危非肌层浸润性膀胱癌患者，不含极高危患者。模型采用确定性分析，从中国卫生系统视角估计五年成本和质量调整生命年（QALY）。费用按各来源年份的人民币金额计，未统一调整至同一价格年份。
+
+网页支持中英文切换，可调整比较证据、BCG 疗程、药价、支付意愿，以及复发后直接行根治性膀胱切除术的条件概率。研究方法、参数定义和文献见[模型与来源](https://poweroak.github.io/GemDoce-value/#methods)。
+
+联系单位：大庆油田总医院，中国。
+
+</details>
+
+<details>
+<summary>Run locally / 本地运行</summary>
+
+Place the website files in a folder named `GemDoce-value`. From its parent directory, run:
+
+将网页文件放入名为 `GemDoce-value` 的文件夹，在其上一级目录运行：
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-[打开概览 / Open overview](http://127.0.0.1:8000/GemDoce-value/)
+Open [http://127.0.0.1:8000/GemDoce-value/](http://127.0.0.1:8000/GemDoce-value/).
+
+</details>
