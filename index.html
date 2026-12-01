@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>概览 · Gem/Doce Value</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main-content" data-i18n="layout.skip">跳至正文</a>
+  <header class="mobile-chrome">
+    <div class="mobile-head-row"><div class="mobile-location"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">G</span><span>Gem/Doce Value</span></a><span id="mobile-current">概览</span></div>
+      <div id="mobile-language-slot"></div>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><span class="menu-symbol" aria-hidden="true"></span><span data-i18n="layout.menu">导航</span></button></div>
+  </header>
+  <div class="app-frame">
+    <aside id="site-sidebar" class="site-rail">
+      <a class="brand desktop-brand" href="#home"><span class="brand-mark" aria-hidden="true">G</span><span>Gem/Doce Value</span></a>
+      <nav class="view-nav" data-i18n-aria-label="calc.primary" aria-label="主导航">
+        <a data-nav="home" href="#home" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span data-i18n="nav.home">概览</span></a>
+        <a data-nav="run-model" href="#run-model"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h4m6 0h6M4 12h10m6 0h0M4 18h1m6 0h9"/><circle cx="11" cy="6" r="2.5"/><circle cx="17" cy="12" r="2.5"/><circle cx="8" cy="18" r="2.5"/></svg><span data-i18n="nav.run-model">运行模型</span></a>
+        <a data-nav="thresholds" href="#thresholds"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v17h17M7 16l4-5 4 2 5-8"/><path stroke-dasharray="2.2 3" d="M6 8h13"/></svg><span data-i18n="nav.thresholds">决策阈值</span></a>
+        <a data-nav="methods" href="#methods"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v15m0-15c-3-2-6-2-10-1v14c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 1Z"/></svg><span data-i18n="nav.methods">模型与来源</span></a>
+      </nav>
+      <div class="rail-bottom">
+        <p data-i18n="language.label" class="rail-label">语言</p>
+        <div id="desktop-language-slot">
+          <div class="language-switch" id="language-controls" role="group" data-i18n-aria-label="language.label" aria-label="语言">
+            <button type="button" data-language="zh-CN" lang="zh-CN" aria-pressed="true">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false"><span class="language-wide">English</span><span class="language-short" aria-hidden="true">EN</span></button>
+          </div>
+        </div>
+        <p class="rail-version"><span data-i18n="layout.version">模型版本</span> <span data-facts="version" data-i18n="layout.versionNumber" class="version-number">2026-12-01.v1</span></p>
+      </div>
+    </aside>
+    <button id="menu-scrim" type="button" aria-hidden="true" tabindex="-1" hidden></button>
+    <div class="content-column">
+    <main id="main-content" tabindex="-1">
+      <noscript><p class="error"><span lang="zh-CN">启用 JavaScript 后可使用计算器。</span> <span lang="en">Enable JavaScript to use the calculator.</span></p></noscript>
+      <div id="boot-state" role="status" data-i18n="calc.loading">正在载入模型……</div>
+      <section class="view overview-view" data-view="home" aria-labelledby="home-heading">
+        <header class="home-heading"><h1 data-i18n="layout.home.title" id="home-heading" tabindex="-1">Gem/Doce 与 BCG 的成本效用</h1>
+          <p data-i18n="layout.home.lead" class="home-lead">本工具从中国卫生系统视角，比较 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌患者初始接受 Gem/Doce 或 BCG 膀胱灌注后的成本与质量调整生命年（QALY），不包括极高危患者。</p>
+          <div class="home-actions"><a href="#run-model" class="button primary-action"><span data-i18n="layout.home.start">进入模型</span></a></div>
+        </header>
+        <section class="study-publication" aria-labelledby="study-heading">
+          <h2 id="study-heading" data-i18n="layout.home.study">研究出处</h2>
+          <p class="study-citation"><span class="study-authors" lang="en">Li L, Zhao J, Xue Z, et al.</span><cite data-i18n="methods.submission.title">吉西他滨序贯多西他赛在何种条件下比 BCG 更具经济价值？中国 BCG 初治高危非肌层浸润性膀胱癌的五年成本–效用与决策阈值分析。</cite></p>
+        </section>
+        <div class="overview-facts">
+          <section><h2 data-i18n="layout.home.compare">比较方案</h2>
+            <dl class="arm-list"><div><dt><i class="arm-marker arm-gem" aria-hidden="true"></i>Gem/Doce</dt><dd data-i18n="layout.home.gem">膀胱内灌注吉西他滨，随后灌注多西他赛。</dd></div>
+            <div><dt><i class="arm-marker arm-bcg" aria-hidden="true"></i>BCG</dt><dd data-i18n="layout.home.bcg">膀胱内灌注卡介苗。</dd></div></dl>
+          </section>
+          <section><h2 data-i18n="layout.home.setting">研究设定</h2><dl class="study-facts">
+            <div><dt data-i18n="layout.home.perspective">分析视角</dt><dd data-i18n="layout.home.china">中国卫生系统</dd></div>
+            <div><dt data-i18n="layout.home.horizon">分析时限</dt><dd data-facts="years" data-i18n="layout.home.period">5 年</dd></div>
+            <div><dt data-i18n="layout.home.discount">年贴现率</dt><dd data-facts="discount" data-i18n="layout.home.discountValue">成本与 QALY 均为 4.5%</dd></div>
+          </dl></section>
+        </div>
+
+      </section>
+      <section class="view" data-view="run-model" hidden>
+        <header class="view-head"><h1 data-i18n="nav.run-model" tabindex="-1">运行模型</h1></header>
+        <div class="workspace" id="workspace" hidden>
+          <section class="sidebar" aria-labelledby="parameters">
+            <div class="section-head"><h2 id="parameters" data-i18n="controls.section">模型设置</h2><button type="button" id="jump-outcomes" class="text-button"><span data-i18n="layout.run.jump">查看当前结果</span><span aria-hidden="true">↓</span></button><button type="button" class="text-button" id="reset-all" data-i18n-aria-label="calc.resetTitle"><span aria-hidden="true">↺</span> <span data-i18n="calc.resetAll">全部恢复</span></button></div>
+            <div class="evidence-schedule"><div class="selector-field"><label for="evidence" data-i18n="controls.scenario.label">比较证据情景</label>
+          <select id="evidence"><option value="mcelree" data-i18n="evidence.garman_mcelree">Garman–McElree</option><option value="refugia" data-i18n="evidence.garman_refugia">Garman–Refugia</option></select>
+          <p class="hint" id="evidence-help"></p>
+        </div>
+<div class="selector-field schedule-field"><label for="plan" data-i18n="controls.regimen.label">BCG 计划给药方案</label><select id="plan"><option value="27" data-i18n="calc.regimenShort" data-i18n-vars='{"n":27}'>27 次灌注</option><option value="19" data-i18n="calc.regimenShort" data-i18n-vars='{"n":19}'>19 次灌注</option></select>
+          <p class="hint" data-i18n="controls.regimen.help">模型对两种 BCG 疗程采用相同的复发过程假设，仅比较给药成本差异，不据此认定临床等效。</p>
+        </div>
+            </div>
+            <div id="run-price-controls"><div id="pricing-controls"><div id="preset-fields"></div><div id="wtp-field"></div>
+              <details id="economic-controls" class="edit-disclosure"><summary><span><span data-i18n="layout.run.priceEdit">编辑药品单价</span><small id="price-values"></small></span></summary><div id="price-fields"></div></details>
+            </div></div>
+          </section>
+          <section class="results" aria-labelledby="outcomes">
+            <div class="section-head results-head"><h2 id="outcomes" tabindex="-1" data-i18n="calc.outcomeHeading">增量结果</h2><span class="scope" data-i18n="calc.horizon" data-i18n-vars='{"years":5}'>5 年时限</span></div>
+            <p data-i18n="calc.direction" class="direction">Gem/Doce 减 BCG · 每例患者的贴现结果</p><p id="invalid-note" class="error" role="status" hidden></p>
+            <div class="metrics" aria-label="增量结果" data-i18n-aria-label="calc.outcomeHeading">
+          <div><h3><abbr data-i18n-title="calc.abbrCost" title="增量成本（ΔCost）">ΔCost</abbr></h3><strong id="delta-cost">—</strong><small data-i18n="unit.cny_per_patient">元/人</small></div>
+          <div><h3><abbr data-i18n-title="calc.abbrQaly" title="模型估计的增量质量调整生命年（ΔQALY）">ΔQALY</abbr></h3><strong id="delta-qaly">—</strong><small data-i18n="unit.qaly_per_patient">QALY/人</small></div>
+          <div><h3><abbr data-i18n-title="calc.abbrInmb" title="增量货币净收益（INMB）">INMB</abbr></h3><strong id="inmb">—</strong><small data-i18n="unit.cny_per_patient">元/人</small></div>
+        </div>
+            <p class="interpretation computed" id="interpretation"></p>
+            <section class="totals">
+          <div class="section-head"><h2 data-i18n="calc.totals">两种策略的总量</h2><span class="scope" data-i18n="calc.perPatient">每例患者</span></div>
+          <table class="data-table computed"><caption class="sr-only" data-i18n="calc.totalsCaption">按初始治疗列示的贴现结果</caption><thead><tr><th scope="col" data-i18n="calc.strategies">初始治疗策略</th><th scope="col" data-i18n="calc.costCny">成本（元）</th><th scope="col" data-i18n="calc.qalyTitle">模型估计 QALY</th></tr></thead><tbody id="strategy-totals"></tbody></table><p class="rounding-note" data-i18n="calc.roundingNote">注：增量使用未舍入数值计算，与表中已舍入数值直接相减可能存在末位差异。</p></section>
+            
+            <details id="metric-definitions" class="detail-section metric-definitions">
+              <summary data-i18n="layout.run.definitions">指标定义与解读</summary>
+              <dl class="reading-list">
+          <div><dt data-i18n="layout.interp.cost">增量成本</dt><dd data-i18n="layout.interp.costText">模型中，ΔCost &lt; 0 表示初始 Gem/Doce 的直接医疗成本低于初始 BCG；ΔCost &gt; 0 表示成本更高。</dd></div>
+          <div><dt data-i18n="layout.interp.qaly">增量 QALY</dt><dd data-i18n="layout.interp.qalyText">模型中，ΔQALY &gt; 0 表示初始 Gem/Doce 的 QALY 高于初始 BCG；ΔQALY &lt; 0 表示更低。费用节省可能伴随 QALY 损失。</dd></div>
+          <div><dt data-i18n="layout.interp.inmb">增量货币净收益</dt><dd><p data-i18n="methods.interpretInmb">INMB = WTP × ΔQALY − ΔCost，其中 WTP 为每增加一个 QALY 的支付意愿阈值。INMB 为正表示在当前 WTP 和模型假设下，Gem/Doce 相对于 BCG 的增量货币净收益为正。</p></dd></div>
+        </dl>
+              <section class="reading-note"><h3 data-i18n="layout.interp.evidence">证据情景如何影响结果</h3><p data-i18n="layout.interp.evidenceText">两种比较证据情景使用同一条 Garman 的 Gem/Doce 曲线，但依据不同研究推算 BCG 曲线。因此，模型估计的 QALY 差值及所选 WTP 下的货币净收益可能随情景改变。</p>
+              </section>
+            </details>
+            <div id="model-figures"><section class="figure-panel" id="panel-survival" aria-labelledby="survival-heading">
+            <div class="figure-title"><h3 id="survival-heading" data-i18n="chart.survival.title">无高级别复发生存率（HG-RFS）</h3><span data-i18n="calc.figure" data-i18n-vars='{"number":"1A–B"}'>图 1A–B</span></div>
+            <div class="legend"><span><i class="line gem"></i>Gem/Doce</span><span><i class="line bcg"></i><span data-i18n="chart.survival.bcg">条件 BCG 比较曲线</span></span></div>
+            <div class="computed plot-box"><svg id="survival-plot" role="img" aria-label="模型估计的逐月无高级别复发生存率。在月份输入框查看数值。" data-i18n-aria-label="calc.survivalAria"></svg></div>
+            <div class="curve-readout computed"><label for="read-month"><span data-i18n="calc.month">月份</span> <input id="read-month" type="number" min="0" max="60" step="any" value="36" inputmode="decimal"></label><span>Gem/Doce <strong id="read-gem"></strong></span><span>BCG <strong id="read-bcg"></strong></span></div>
+            <p class="figure-note" id="curve-note"></p>
+          </section></div>
+            <details id="breakdown" class="detail-section"><summary data-i18n="calc.breakdown">成本、QALY 与事件分解</summary><div class="computed" id="component-tables"></div><p class="care-assumption-note" data-i18n="calc.residualNote">其他照护成本采用研究者设定的预算，非直接观测费用。</p></details>
+            <p class="figure-note" data-i18n="scope.cost_year">费用采用各来源报告年份的人民币金额，未统一调整至同一价格年份。</p>
+          <p class="figure-note" data-i18n="calc.methodNote" data-i18n-vars='{"years":5,"rate":4.5}'>自首次灌注起计算 5 年的结果，成本和 QALY 的年贴现率均为 4.5%。模型不纳入极高危患者。</p>
+            <section class="files-section"><h3 data-i18n="layout.run.fileTitle">参数与结果文件</h3><div class="file-toolbar"><button type="button" class="button export-button" id="download-results" disabled>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-i18n="calc.download">下载结果</span>
+      </button><div class="file-actions"><button type="button" id="download-parameters" class="secondary-button" data-i18n="calc.saveParams">保存参数</button>
+          <button type="button" id="restore-button" class="secondary-button" data-i18n="calc.restore">恢复参数文件</button><input id="restore-file" type="file" accept=".json,application/json" hidden>
+        </div>
+        <p class="hint" data-i18n="calc.exportHelp">各语言模式导出的 CSV 结果与 JSON 参数使用相同的字段名、单位和数值精度。</p>
+        <p id="scenario-message" class="hint" role="status"></p></div></section>
+          </section>
+        </div>
+      </section>
+      <section class="view" data-view="thresholds" hidden>
+        <header class="view-head"><h1 data-i18n="nav.thresholds" tabindex="-1">决策阈值</h1></header><div class="scenario-summary" data-scenario-summary></div><p class="error" data-scenario-error role="status" hidden></p>
+        <div class="threshold-switch" data-i18n-aria-label="nav.thresholds" role="group">
+          <a id="tab-price" href="#thresholds/price" data-threshold="price" aria-controls="panel-price"><span data-i18n="layout.threshold.price">药价阈值</span></a>
+          <a id="tab-rc" href="#thresholds/rc" data-threshold="rc" aria-controls="panel-rc"><span data-i18n="layout.threshold.rc">条件 RC</span></a>
+        </div>
+        <section class="figure-panel" id="panel-price" role="region" aria-labelledby="tab-price" hidden>
+            <div class="figure-title"><h3 data-i18n="chart.price.title">Gem/Doce 药价阈值</h3></div>
+            <p class="hint" data-i18n="calc.priceContent">每次灌注吉西他滨与多西他赛的合计购置费用。</p>
+            <details id="threshold-price-editor" class="edit-disclosure"><summary data-i18n="layout.threshold.edit">调整药价与 WTP</summary><div id="threshold-price-controls"></div></details>
+            <div class="legend"><span><i class="mark-ring"></i>BCG19</span><span><i class="mark-diamond"></i>BCG27</span></div>
+            <div class="legend price-reference-legend" id="price-references" aria-label="Gem/Doce 每次灌注的参考联合药价（元）" data-i18n-aria-label="calc.refprices"></div>
+            <div class="computed plot-box"><svg id="price-plot" role="img" aria-label="两种 BCG 计划的等成本和零 INMB 药价，数值见下表。" data-i18n-aria-label="calc.priceAria"></svg></div>
+            <table class="data-table computed"><caption class="sr-only" data-i18n="calc.thresholdCaption">Gem/Doce 每次灌注的阈值药价（元）</caption><thead><tr><th scope="col"><span data-i18n="calc.priceHeader">阈值药价</span><br><small data-i18n="calc.gemUnit">元/次灌注</small></th><th scope="col">BCG19</th><th scope="col">BCG27</th></tr></thead><tbody id="price-table"></tbody></table>
+            <p class="figure-note" id="price-note"></p>
+          </section>
+        <section class="figure-panel" id="panel-rc" role="region" aria-labelledby="tab-rc" hidden>
+            <div class="figure-title"><h3 data-i18n="calc.rcTitle">直接行根治性膀胱切除术（RC）</h3></div>
+            <p class="hint" data-i18n="controls.rc.help">在首次高级别复发未伴肌层浸润、符合手术条件并到达治疗决策点的患者中，直接接受根治性膀胱切除术的条件概率。它不是全队列累计 RC 发生率。</p>
+            <div id="rc-fields" class="rc-fields"></div>
+            <p id="rc-instructions" class="figure-note" data-i18n="calc.rcDirections">可拖动图中点或分别输入两臂百分比。焦点位于图上时，按方向键可移动一个百分点。</p>
+            <div class="computed rc-layout"><svg id="rc-plot" role="group" tabindex="0" aria-label="直接 RC 条件概率与比较结果" data-i18n-aria-label="calc.rcAria" aria-describedby="rc-instructions rc-summary"></svg>
+              <div class="rc-key"><h4 data-i18n="calc.rcKey">健康与经济学结果</h4>
+                <ol class="region-list"><li><b class="region r1">1</b><span>ΔQALY ≥ 0<br>INMB ≥ 0</span></li><li><b class="region r2">2</b><span>ΔQALY &lt; 0<br>INMB ≥ 0</span></li><li><b class="region r3">3</b><span>ΔQALY ≥ 0<br>INMB &lt; 0</span></li><li><b class="region r4">4</b><span>ΔQALY &lt; 0<br>INMB &lt; 0</span></li></ol>
+                <div class="legend vertically"><span><i class="line health"></i>ΔQALY = 0</span><span><i class="line money"></i>INMB = 0</span><span><i class="point-key"></i><span data-i18n="chart.rc.selected">当前设置</span></span></div>
+              </div>
+            </div>
+            <p id="rc-summary" class="map-summary computed"></p><p id="rc-note" class="figure-note" hidden></p>
+          </section>
+        
+      </section>
+      <section class="view" data-view="methods" hidden>
+        <header class="view-head"><h1 data-i18n="nav.methods" tabindex="-1">模型与来源</h1></header><div class="methods-content"><section class="methods-intro"><h2 data-i18n="layout.methods.scope">模型人群与分析视角</h2><p data-i18n="methods.intro">本队列模型比较初始吉西他滨序贯多西他赛（Gem/Doce）与卡介苗（BCG）膀胱灌注。研究对象为 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌（NMIBC）患者，不包括极高危患者。模型从中国卫生系统视角估计直接医疗成本和质量调整生命年（QALY），自首次灌注起模拟，以开始初始诱导灌注的全体患者为分母计算人均结果。</p></section>
+        <details class="methods-topic" id="topic-evidence"><summary data-i18n="methods.recurrence">复发风险的证据来源</summary>
+<div class="topic-body"><p data-i18n="methods.garman" data-facts="end m1 m2 m3 n s1 s2 s3">Garman 的单臂 2 期研究有 25 名可评估患者，第 12、24 和 36 个月的无高级别复发生存率（HG-RFS）分别为 92%、84% 和 80%。模型假设各区间内危险率恒定，并将第 24 至 36 个月的危险率延用至第 60 个月。两个比较情景共用这条 Gem/Doce 曲线。</p>
+    <ul>
+      <li data-i18n="methods.mcelree" data-facts="bcgPatients hr withInterferon">Garman–McElree：模型将 Gem/Doce 危险率除以 McElree 研究中 Gem/Doce 相对 BCG 的调整后风险比（hazard ratio，HR = 0.57），推算 BCG 危险率。在该回顾性队列的 174 名 BCG 治疗患者中，137 名同时接受了干扰素 α2b。</li>
+      <li data-i18n="methods.refugia" data-facts="atRisk m1 m2">Garman–Refugia：模型根据 Refugia 研究两组在第 12 和 24 个月的 HG-RFS 推算分段风险比（HR），第 24 个月后延用第二年的 HR。至第 24 个月，Gem/Doce 组仍处于风险集的患者仅余 5 人。</li>
+    </ul>
+    <p data-i18n="methods.transfer">这些条件 BCG 曲线将相对效应应用于不同研究。各研究的人群、结局和治疗方案存在差异，也未一致区分极高危患者。HG-RFS 图展示模型输入曲线；计算首次高级别复发事件数时，模型另行考虑死亡和复发前膀胱切除的竞争风险。</p></div></details>
+<details class="methods-topic" id="topic-model"><summary data-i18n="methods.course">疾病进程与治疗路径</summary>
+<div class="topic-body"><p data-i18n="methods.states" data-facts="step">确定性模型从首次诱导灌注开始，以 0.25 个月为步长，并按季度汇总。八个状态为初始治疗后无高级别复发、首次高级别复发后待决策、挽救治疗后疾病受控、挽救失败、术前肌层浸润性膀胱癌（MIBC）、根治性膀胱切除术（RC）后生存、转移性疾病和死亡。模型在 RC 后继续区分手术指征。</p>
+    <p data-i18n="methods.rcPath" data-facts="wait">首次高级别复发已伴肌层浸润的患者进入肌层浸润路径。对于复发未伴肌层浸润且符合手术条件的患者，模型假设从复发至治疗决策平均用时 0.5 个月。在到达决策点的人群中，未直接接受 RC 者改用另一组的膀胱灌注方案进行挽救治疗。累计 RC 数还包括经其他路径接受手术的人次。</p>
+    <p data-i18n="controls.rc.help">在首次高级别复发未伴肌层浸润、符合手术条件并到达治疗决策点的患者中，直接接受根治性膀胱切除术的条件概率。它不是全队列累计 RC 发生率。</p>
+    <p data-i18n="methods.resection" data-facts="day repeat">对首次高级别复发或挽救失败后第 28 天仍待处置且有再次经尿道切除指征的事件，模型按 75% 的执行率计入再次切除费用和短期效用损失。模型中的分期与治疗分配不因此改变。部分后续风险和剩余照护费用由研究者设定。</p></div></details>
+<details class="methods-topic" id="topic-prices"><summary data-i18n="methods.prices">药价与决策阈值</summary>
+<div class="topic-body"><p data-i18n="methods.schedules" data-facts="gdDoses longPlan shortPlan">Gem/Doce 计划灌注 28 次，BCG 计划灌注 27 或 19 次。模型保持两种 BCG 疗程的复发危险率相同，仅比较给药成本差异，不据此认定临床等效。预期用量取决于持续治疗时间、复发和竞争事件。</p>
+    <p data-i18n="methods.pricing" data-facts="dose salvage">Gem/Doce 药价为每次灌注两种药物的合计购置费用，两档预设均使用国产多西他赛。BCG 药价以每 120 mg 剂量计。相应药价同时用于初始治疗和交叉挽救诱导治疗。灌注操作费和门诊费单独计算。基准情景还计入挽救期间的剩余照护费用，并按计划 6 次挽救诱导灌注计价。</p>
+    <p data-i18n="scope.cost_year">费用采用各来源报告年份的人民币金额，未统一调整至同一价格年份。</p>
+    <p data-i18n="methods.boundaries">等成本阈值是使 ΔCost = 0 的 Gem/Doce 每次灌注联合药价。零 INMB 阈值是在所选 WTP 下使 INMB = 0 的同一药价指标。RC 图各区域展示两臂条件概率取不同组合时 ΔQALY 和 INMB 的符号，区域面积不代表概率。</p>
+    <p data-i18n="methods.extension" data-facts="discount longPlan shortPlan years">投稿图 2 使用 BCG27。网页 RC 图还支持另行核验的 BCG19 给药成本情景。交互模型的时限为 5 年，成本和 QALY 均按年率 4.5% 贴现。其他已核验时限和贴现率的固定组合见下表。</p>
+    <p data-i18n="scope.psa">Garman 构造情景未开展完整概率敏感性分析，因为跨研究迁移的疗效输入缺少可靠联合分布。</p></div></details>
+<details class="methods-topic" id="topic-fixed-scenarios"><summary data-i18n="layout.methods.time">分析时限与贴现率（表 S3C）</summary>
+<div class="topic-body"><p data-i18n="methods.fixed" data-facts="bcgPrice domestic dose gdDoses imported longPlan rc wtp">固定情景取自在线补充材料 1 的表 S3C。Gem/Doce 和 BCG 分别计划灌注 28 次和 27 次，院内 BCG 药价为每 120 mg 人民币 1,476 元。两臂直接 RC 的条件概率均为 25%，WTP 为 199,330 元/QALY。所选年贴现率同时用于成本和 QALY。采用国产或进口吉西他滨时，Gem/Doce 每次灌注的联合药费分别为 111.86 元和 1,415.83 元。</p>
+    <div id="sensitivity-panel" hidden>
+      <label data-i18n="methods.selector" for="sensitivity-case">比较证据情景与吉西他滨来源</label>
+      <select id="sensitivity-case">
+        <option value="mcelree-domestic">Garman–McElree · 国产吉西他滨</option>
+        <option value="mcelree-imported">Garman–McElree · 进口吉西他滨</option>
+        <option value="refugia-domestic">Garman–Refugia · 国产吉西他滨</option>
+        <option value="refugia-imported">Garman–Refugia · 进口吉西他滨</option>
+      </select>
+      <table class="data-table sensitivity-table">
+        <caption id="sensitivity-caption" aria-live="polite"></caption>
+        <thead><tr><th data-i18n="methods.months" scope="col">月数</th><th data-i18n="methods.rate" scope="col">年贴现率</th><th data-i18n="methods.deltaCost" scope="col">Δ成本（元）</th><th data-i18n="methods.deltaQaly" scope="col">ΔQALY</th><th data-i18n="methods.inmb" scope="col">INMB（元）</th></tr></thead>
+        <tbody id="sensitivity-body"></tbody>
+      </table>
+    </div>
+    <p data-i18n="methods.horizonNote" data-facts="m2 m3">第 36 个月是 Garman 研究最后一个报告的时间点。Garman–Refugia 情景在第 24 个月后延用第二年的风险比（HR）。延长分析时限会改变各健康状态的停留时间、治疗暴露和后续费用。</p></div></details>
+<details class="methods-topic" id="topic-references"><summary data-i18n="methods.sources">研究与参考文献</summary>
+<div class="topic-body"><p><span lang="en">Li L, Zhao J, Xue Z, et al.</span> <cite data-i18n="methods.submission.title">吉西他滨序贯多西他赛在何种条件下比 BCG 更具经济价值？中国 BCG 初治高危非肌层浸润性膀胱癌的五年成本–效用与决策阈值分析。</cite></p>
+    <ol class="references">
+      <li><span lang="en">Garman TS, Lokeshwar S, Campbell J, et al.</span> <a href="https://doi.org/10.1097/JU.0000000000005179"><cite data-i18n="methods.garman.title">吉西他滨和多西他赛膀胱灌注一线治疗既往未接受 BCG 的非肌层浸润性尿路上皮癌：2 期试验三年随访结果。</cite></a> <span lang="en">J Urol. 2026;216:540–550.</span></li>
+      <li><span lang="en">McElree IM, Steinberg RL, Mott SL, et al.</span> <a href="https://doi.org/10.1001/jamanetworkopen.2023.0849"><cite data-i18n="methods.mcelree.title">吉西他滨序贯多西他赛与卡介苗膀胱灌注治疗高危非肌层浸润性膀胱癌的比较。</cite></a> <span lang="en">JAMA Netw Open. 2023;6:e230849.</span></li>
+      <li><span lang="en">Refugia JM, Roebuck E, Thakker P, et al.</span> <a href="https://doi.org/10.1016/j.urology.2024.06.020"><cite data-i18n="methods.refugia.title">序贯膀胱灌注化疗治疗初治高危非肌层浸润性膀胱癌：肿瘤学结局、耐受性及与同期对照的比较。</cite></a> <span lang="en">Urology. 2024;192:61–66.</span></li>
+      <li><span lang="en">Yu H, Li K, Hu H, et al.</span> <a href="https://doi.org/10.3760/cma.j.cn112330-20200712-00535"><cite data-i18n="methods.yu.title">国产卡介苗与表柔比星膀胱灌注预防中、高危非肌层浸润性膀胱癌复发的疗效及卡介苗灌注疗效预测因素：随访两年的多中心随机对照试验。</cite></a> <span lang="en">Chin J Urol. 2020;41:724–730.</span> <span data-i18n="methods.yu.schedule" data-facts="shortPlan">BCG19 计划疗程的来源。</span></li>
+    </ol></div></details>
+        <p class="methods-version"><span data-facts="version" data-i18n="methods.version">计算器模型版本 2026-12-01.v1。</span></p>
+        <section id="contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading" tabindex="-1" data-i18n="methods.contact.title">联系与反馈</h2>
+          <p data-i18n="methods.contact.intro">如对模型或网页使用有疑问或建议，请联系：</p>
+          <address>
+            <p lang="en">Dr. Liliang Li</p>
+            <p data-i18n="methods.contact.affiliation">大庆油田总医院，中国</p>
+            <a href="mailto:lllmed2006@gmail.com">lllmed2006@gmail.com</a>
+          </address>
+        </section>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a href="#methods/contact" data-i18n="layout.contact">联系作者</a>
+    </footer>
+    </div>
+  </div>
+</body>
+</html>

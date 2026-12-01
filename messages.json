@@ -1,0 +1,1568 @@
+{
+  "messages": {
+    "nav.overview": {
+      "en": "Overview",
+      "zh-CN": "概览"
+    },
+    "nav.run_model": {
+      "en": "Run model",
+      "zh-CN": "运行模型"
+    },
+    "nav.thresholds": {
+      "en": "Decision thresholds",
+      "zh-CN": "决策阈值"
+    },
+    "nav.interpretation": {
+      "en": "Interpretation",
+      "zh-CN": "结果解读"
+    },
+    "nav.model_sources": {
+      "en": "Model and sources",
+      "zh-CN": "模型与来源"
+    },
+    "language.label": {
+      "en": "Language",
+      "zh-CN": "语言"
+    },
+    "language.en": {
+      "en": "English",
+      "zh-CN": "English"
+    },
+    "language.zh_cn": {
+      "en": "中文",
+      "zh-CN": "中文"
+    },
+    "home.title": {
+      "en": "GemDoce-value",
+      "zh-CN": "GemDoce-value"
+    },
+    "home.subtitle": {
+      "en": "Costs, QALYs and decision thresholds over {horizonYears} years",
+      "zh-CN": "{horizonYears} 年时限内的成本、QALY 与决策阈值"
+    },
+    "home.description": {
+      "en": "Explore how comparative evidence, drug prices and recurrence pathways affect modeled outcomes for initial Gem/Doce versus BCG.",
+      "zh-CN": "查看比较证据、药价和复发后路径如何影响初始 Gem/Doce 与 BCG 的模型结果。"
+    },
+    "home.scope": {
+      "en": "A research model for BCG-naïve high-risk NMIBC, excluding very-high-risk disease.",
+      "zh-CN": "研究对象为 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌患者，不包括极高危患者。"
+    },
+    "home.start": {
+      "en": "Open the model",
+      "zh-CN": "进入模型"
+    },
+    "controls.section": {
+      "en": "Model settings",
+      "zh-CN": "模型设置"
+    },
+    "controls.scenario.label": {
+      "en": "Evidence scenario",
+      "zh-CN": "比较证据情景"
+    },
+    "controls.scenario.help": {
+      "en": "Each scenario uses a different study to construct the BCG comparator. Results are reported separately.",
+      "zh-CN": "各情景依据不同研究构建条件 BCG 比较曲线，结果分别报告，不取平均。"
+    },
+    "evidence.garman_mcelree": {
+      "en": "Garman–McElree",
+      "zh-CN": "Garman–McElree"
+    },
+    "evidence.garman_refugia": {
+      "en": "Garman–Refugia",
+      "zh-CN": "Garman–Refugia"
+    },
+    "controls.regimen.label": {
+      "en": "Planned BCG schedule",
+      "zh-CN": "BCG 计划给药方案"
+    },
+    "controls.regimen.bcg19": {
+      "en": "BCG: {plannedInstillations} planned instillations",
+      "zh-CN": "BCG：计划灌注 {plannedInstillations} 次"
+    },
+    "controls.regimen.bcg27": {
+      "en": "BCG: {plannedInstillations} planned instillations",
+      "zh-CN": "BCG：计划灌注 {plannedInstillations} 次"
+    },
+    "controls.regimen.help": {
+      "en": "The model uses the same recurrence hazards for both BCG schedules to compare delivery costs. This assumption does not establish clinical equivalence.",
+      "zh-CN": "模型对两种 BCG 疗程采用相同的复发过程假设，仅比较给药成本差异，不据此认定临床等效。"
+    },
+    "controls.price_preset.label": {
+      "en": "Drug-price preset",
+      "zh-CN": "药价预设"
+    },
+    "controls.price_preset.domestic": {
+      "en": "Domestic gemcitabine + domestic docetaxel",
+      "zh-CN": "国产吉西他滨＋国产多西他赛"
+    },
+    "controls.price_preset.imported": {
+      "en": "Imported gemcitabine + domestic docetaxel",
+      "zh-CN": "进口吉西他滨＋国产多西他赛"
+    },
+    "controls.price_preset.custom": {
+      "en": "Custom prices",
+      "zh-CN": "自定义药价"
+    },
+    "controls.wtp.label": {
+      "en": "Willingness-to-pay threshold",
+      "zh-CN": "支付意愿阈值"
+    },
+    "controls.wtp.help": {
+      "en": "WTP sets the value of one additional modeled QALY. It changes INMB while costs and QALYs stay fixed.",
+      "zh-CN": "WTP 表示本分析为每增加一个 QALY 赋予的货币价值。调整 WTP 会改变 INMB，成本和 QALY 不变。"
+    },
+    "controls.wtp.unit": {
+      "en": "CNY/QALY",
+      "zh-CN": "元/QALY"
+    },
+    "controls.drug_prices.title": {
+      "en": "Drug acquisition prices",
+      "zh-CN": "药品购置价格"
+    },
+    "controls.gemdoce_price.label": {
+      "en": "Combined Gem/Doce drug price",
+      "zh-CN": "Gem/Doce 联合药费"
+    },
+    "controls.gemdoce_price.help": {
+      "en": "Price of both drugs per instillation. It applies to initial Gem/Doce and to Gem/Doce used as crossover salvage.",
+      "zh-CN": "每次灌注两种药物的合计购置费用，同时用于初始 Gem/Doce 治疗和交叉挽救用药。"
+    },
+    "controls.gemdoce_price.unit": {
+      "en": "CNY/instillation",
+      "zh-CN": "元/次灌注"
+    },
+    "controls.bcg_price.label": {
+      "en": "BCG drug price",
+      "zh-CN": "BCG 药费"
+    },
+    "controls.bcg_price.help": {
+      "en": "Price per {bcgDoseMg} mg dose. It applies to initial BCG and to BCG used as crossover salvage.",
+      "zh-CN": "每 {bcgDoseMg} mg 剂量的购置费用，同时用于初始 BCG 治疗和交叉挽救用药。"
+    },
+    "controls.bcg_price.unit": {
+      "en": "CNY/{bcgDoseMg} mg dose",
+      "zh-CN": "元/{bcgDoseMg} mg 剂量"
+    },
+    "controls.rc_gemdoce.label": {
+      "en": "Conditional direct RC probability after initial Gem/Doce",
+      "zh-CN": "初始 Gem/Doce 后直接 RC 的条件概率"
+    },
+    "controls.rc_bcg.label": {
+      "en": "Conditional direct RC probability after initial BCG",
+      "zh-CN": "初始 BCG 后直接 RC 的条件概率"
+    },
+    "controls.rc.help": {
+      "en": "Among surgically eligible patients who reach a treatment decision after their first non–muscle-invasive high-grade recurrence, this is the probability of proceeding directly to radical cystectomy. It is not the cumulative RC rate in the full cohort.",
+      "zh-CN": "在首次高级别复发未伴肌层浸润、符合手术条件并到达治疗决策点的患者中，直接接受根治性膀胱切除术的条件概率。它不是全队列累计 RC 发生率。"
+    },
+    "controls.horizon.label": {
+      "en": "Time horizon",
+      "zh-CN": "分析时限"
+    },
+    "controls.discount.label": {
+      "en": "Annual discount rate",
+      "zh-CN": "年贴现率"
+    },
+    "controls.fixed_scenarios.help": {
+      "en": "Only validated scenarios and parameter combinations are available.",
+      "zh-CN": "仅提供已验证的情景及参数组合。"
+    },
+    "chart.survival.title": {
+      "en": "High-grade recurrence-free survival",
+      "zh-CN": "无高级别复发生存率（HG-RFS）"
+    },
+    "chart.survival.x": {
+      "en": "Months from first instillation",
+      "zh-CN": "首次灌注后的月数"
+    },
+    "chart.survival.y": {
+      "en": "HG-RFS (%)",
+      "zh-CN": "无高级别复发生存率（%）"
+    },
+    "chart.survival.reported": {
+      "en": "Reported landmarks",
+      "zh-CN": "研究报告的时间点估计"
+    },
+    "chart.survival.extrapolation": {
+      "en": "Extrapolation after month {extrapolationStartMonth}",
+      "zh-CN": "第 {extrapolationStartMonth} 个月后的外推"
+    },
+    "chart.survival.gemdoce": {
+      "en": "Garman-based Gem/Doce trajectory",
+      "zh-CN": "基于 Garman 的 Gem/Doce 轨迹"
+    },
+    "chart.survival.bcg": {
+      "en": "Conditional BCG comparator",
+      "zh-CN": "条件 BCG 比较曲线"
+    },
+    "chart.survival.note": {
+      "en": "The Gem/Doce tail is extrapolated after month {gemdoceTailStartMonth}. The Refugia comparator carries its last interval hazard ratio beyond month {refugiaRatioCarryMonth}. HG-RFS is not the cumulative incidence of first recurrence with competing events.",
+      "zh-CN": "Gem/Doce 曲线在第 {gemdoceTailStartMonth} 个月后外推。Refugia 比较曲线在第 {refugiaRatioCarryMonth} 个月后延用末段风险比（HR）。HG-RFS 不等同于考虑竞争事件后的首次复发累积发生率。"
+    },
+    "chart.price.title": {
+      "en": "Gem/Doce drug-price thresholds",
+      "zh-CN": "Gem/Doce 药价阈值"
+    },
+    "chart.price.x": {
+      "en": "Combined Gem/Doce drug price (CNY/instillation)",
+      "zh-CN": "Gem/Doce 联合药费（元/次灌注）"
+    },
+    "chart.price.equal_cost": {
+      "en": "Equal-cost threshold",
+      "zh-CN": "等成本阈值"
+    },
+    "chart.price.zero_inmb": {
+      "en": "Zero-INMB threshold",
+      "zh-CN": "零 INMB 阈值"
+    },
+    "chart.price.current": {
+      "en": "Selected Gem/Doce price",
+      "zh-CN": "当前 Gem/Doce 药价"
+    },
+    "chart.rc.title": {
+      "en": "Outcomes across conditional direct RC probabilities",
+      "zh-CN": "不同直接 RC 条件概率下的结果"
+    },
+    "chart.rc.x": {
+      "en": "Direct RC after initial BCG (%)",
+      "zh-CN": "初始 BCG 后直接 RC（%）"
+    },
+    "chart.rc.y": {
+      "en": "Direct RC after initial Gem/Doce (%)",
+      "zh-CN": "初始 Gem/Doce 后直接 RC（%）"
+    },
+    "chart.rc.equal_qaly": {
+      "en": "Equal-QALY boundary",
+      "zh-CN": "等 QALY 边界"
+    },
+    "chart.rc.zero_inmb": {
+      "en": "Zero-INMB boundary",
+      "zh-CN": "零 INMB 边界"
+    },
+    "chart.rc.base_case": {
+      "en": "Base case",
+      "zh-CN": "基准情景"
+    },
+    "chart.rc.selected": {
+      "en": "Selected settings",
+      "zh-CN": "当前设置"
+    },
+    "chart.rc.zone_pp": {
+      "en": "Nonnegative ΔQALY and nonnegative INMB",
+      "zh-CN": "ΔQALY 非负；INMB 非负"
+    },
+    "chart.rc.zone_np": {
+      "en": "Negative ΔQALY and nonnegative INMB",
+      "zh-CN": "ΔQALY 为负；INMB 非负"
+    },
+    "chart.rc.zone_pn": {
+      "en": "Nonnegative ΔQALY and negative INMB",
+      "zh-CN": "ΔQALY 非负；INMB 为负"
+    },
+    "chart.rc.zone_nn": {
+      "en": "Negative ΔQALY and negative INMB",
+      "zh-CN": "ΔQALY 为负；INMB 为负"
+    },
+    "chart.boundary_outside": {
+      "en": "No boundary crosses the displayed parameter range.",
+      "zh-CN": "边界未穿过当前显示的参数范围。"
+    },
+    "chart.cost_components.title": {
+      "en": "Cost components",
+      "zh-CN": "成本构成"
+    },
+    "chart.qaly_components.title": {
+      "en": "QALY contributions by state",
+      "zh-CN": "各健康状态的 QALY 贡献"
+    },
+    "chart.events.title": {
+      "en": "Modeled events per {populationSize} patients",
+      "zh-CN": "每 {populationSize} 名患者的模型估计事件数"
+    },
+    "results.heading": {
+      "en": "Model results",
+      "zh-CN": "模型结果"
+    },
+    "results.cost": {
+      "en": "Total cost",
+      "zh-CN": "总成本"
+    },
+    "results.qaly": {
+      "en": "Total QALYs",
+      "zh-CN": "总 QALY"
+    },
+    "results.delta_cost": {
+      "en": "Incremental cost (ΔCost)",
+      "zh-CN": "增量成本（ΔCost）"
+    },
+    "results.delta_qaly": {
+      "en": "Incremental QALYs (ΔQALY)",
+      "zh-CN": "增量 QALY（ΔQALY）"
+    },
+    "results.inmb": {
+      "en": "Incremental net monetary benefit (INMB)",
+      "zh-CN": "增量货币净收益（INMB）"
+    },
+    "results.comparison": {
+      "en": "All differences are per person starting treatment, calculated as Gem/Doce minus BCG.",
+      "zh-CN": "所有差值均为 Gem/Doce 减 BCG，按每例开始初始治疗的患者计。"
+    },
+    "results.inmb_formula": {
+      "en": "INMB = WTP × ΔQALY − ΔCost",
+      "zh-CN": "INMB = WTP × ΔQALY − ΔCost"
+    },
+    "unit.cny_per_patient": {
+      "en": "CNY/patient",
+      "zh-CN": "元/人"
+    },
+    "unit.qaly_per_patient": {
+      "en": "QALYs/patient",
+      "zh-CN": "QALY/人"
+    },
+    "unit.percent": {
+      "en": "%",
+      "zh-CN": "%"
+    },
+    "unit.years": {
+      "en": "years",
+      "zh-CN": "年"
+    },
+    "unit.percent_per_year": {
+      "en": "% per year",
+      "zh-CN": "%/年"
+    },
+    "unit.events_per_population": {
+      "en": "Events per {populationSize} patients starting treatment",
+      "zh-CN": "每 {populationSize} 例初始治疗患者的事件数"
+    },
+    "action.reset": {
+      "en": "Reset to baseline",
+      "zh-CN": "恢复基准设置"
+    },
+    "action.export_csv": {
+      "en": "Export CSV",
+      "zh-CN": "导出 CSV"
+    },
+    "action.export_json": {
+      "en": "Export settings as JSON",
+      "zh-CN": "导出参数 JSON"
+    },
+    "action.show_more": {
+      "en": "Show details",
+      "zh-CN": "查看详情"
+    },
+    "action.show_less": {
+      "en": "Hide details",
+      "zh-CN": "收起详情"
+    },
+    "error.number": {
+      "en": "Enter a valid number for {parameterLabel}.",
+      "zh-CN": "请为“{parameterLabel}”输入有效数值。"
+    },
+    "error.range": {
+      "en": "{parameterLabel} must be between {min} and {max} {unit}.",
+      "zh-CN": "“{parameterLabel}”必须介于 {min} 至 {max} {unit} 之间。"
+    },
+    "error.unsupported_combination": {
+      "en": "This parameter combination has not been validated. Select a supported scenario.",
+      "zh-CN": "此参数组合尚未验证，请选择已支持的情景。"
+    },
+    "error.calculation": {
+      "en": "Results could not be calculated for these settings. {reason}",
+      "zh-CN": "无法计算当前设置的结果。{reason}"
+    },
+    "error.export": {
+      "en": "The export failed. Please try again.",
+      "zh-CN": "导出失败，请重试。"
+    },
+    "error.no_results": {
+      "en": "No results are available for the selected scenario.",
+      "zh-CN": "当前情景暂无可用结果。"
+    },
+    "error.unknown_preset": {
+      "en": "The preset {presetName} is not available.",
+      "zh-CN": "预设“{presetName}”不可用。"
+    },
+    "action.import_json": {
+      "en": "Restore settings from JSON",
+      "zh-CN": "从 JSON 恢复参数"
+    },
+    "error.import_json": {
+      "en": "The settings file could not be loaded. {reason}",
+      "zh-CN": "无法读取参数文件。{reason}"
+    },
+    "info.import_complete": {
+      "en": "Settings restored.",
+      "zh-CN": "参数已恢复。"
+    },
+    "scope.perspective": {
+      "en": "Direct medical costs from the Chinese healthcare-system perspective.",
+      "zh-CN": "中国医疗卫生系统视角；纳入直接医疗成本。"
+    },
+    "scope.population": {
+      "en": "BCG-naïve patients with high-risk NMIBC, excluding very-high-risk disease. These are cohort-model results, not patient-specific treatment recommendations.",
+      "zh-CN": "研究对象为 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌患者，不包括极高危患者。结果来自队列模型，不作为个体治疗建议。"
+    },
+    "scope.cost_year": {
+      "en": "Costs are expressed in CNY as reported in each source year, without adjustment to a common price year.",
+      "zh-CN": "费用采用各来源报告年份的人民币金额，未统一调整至同一价格年份。"
+    },
+    "scope.horizon_discount": {
+      "en": "The selected horizon is {horizonYears} years with annual discounting of {discountRatePercent}%. The baseline horizon is {baselineHorizonYears} years.",
+      "zh-CN": "当前时限：{horizonYears} 年。年贴现率：{discountRatePercent}%。基准时限：{baselineHorizonYears} 年。"
+    },
+    "scope.inputs": {
+      "en": "Results depend on the evidence source and model assumptions. Different scenarios can yield different conclusions.",
+      "zh-CN": "结果取决于证据来源和模型假设，不同情景可以得出不同结论。"
+    },
+    "scope.psa": {
+      "en": "The Garman scenarios lack a reliable joint distribution for the comparative effects transferred from other studies. The study therefore did not conduct a full probabilistic sensitivity analysis for these scenarios.",
+      "zh-CN": "Garman 构造情景未开展完整概率敏感性分析，因为跨研究迁移的疗效输入缺少可靠联合分布。"
+    },
+    "scope.voi": {
+      "en": "CEAC and EVPI, EVPPI, EVSI and ENBS are not included in this release. Earlier exploratory outputs are not used as results for the current Garman model.",
+      "zh-CN": "本版本不提供 CEAC 及 EVPI、EVPPI、EVSI、ENBS。早期探索性输出不作为当前 Garman 模型的结果。"
+    },
+    "scope.sources": {
+      "en": "Inputs and assumptions are documented with their sources in Model and sources.",
+      "zh-CN": "输入和假设及其来源见“模型与来源”。"
+    },
+    "scope.version": {
+      "en": "Model version: {modelVersion}. Data version: {dataVersion}.",
+      "zh-CN": "模型版本：{modelVersion}。数据版本：{dataVersion}。"
+    },
+    "summary.health.positive": {
+      "en": "Gem/Doce has higher modeled QALYs than BCG under the selected assumptions.",
+      "zh-CN": "在所选假设下，Gem/Doce 的模型估计 QALY 高于 BCG。"
+    },
+    "summary.health.negative": {
+      "en": "Gem/Doce has lower modeled QALYs than BCG under the selected assumptions.",
+      "zh-CN": "在所选假设下，Gem/Doce 的模型估计 QALY 低于 BCG。"
+    },
+    "summary.health.zero": {
+      "en": "The modeled QALY difference falls within the tolerance for zero. Clinical equivalence cannot be inferred.",
+      "zh-CN": "模型估计的 QALY 差异在既有数值容差内接近零；这不证明临床等效。"
+    },
+    "summary.money.positive": {
+      "en": "INMB is positive for Gem/Doce relative to BCG at the selected WTP threshold.",
+      "zh-CN": "在所选支付意愿阈值下，Gem/Doce 相对于 BCG 的 INMB 为正。"
+    },
+    "summary.money.negative": {
+      "en": "INMB is negative for Gem/Doce relative to BCG at the selected WTP threshold.",
+      "zh-CN": "在所选支付意愿阈值下，Gem/Doce 相对于 BCG 的 INMB 为负。"
+    },
+    "summary.money.zero": {
+      "en": "At this WTP, INMB falls within the tolerance for zero. Clinical equivalence cannot be inferred.",
+      "zh-CN": "在所选支付意愿阈值下，INMB 在既有数值容差内接近零；这不证明临床等效。"
+    },
+    "summary.combined.pp": {
+      "en": "Under the selected assumptions and WTP threshold, Gem/Doce has higher modeled QALYs and a positive INMB relative to BCG.",
+      "zh-CN": "在所选假设和支付意愿阈值下，与 BCG 相比，Gem/Doce 的模型估计 QALY 更高，INMB 为正。"
+    },
+    "summary.combined.np": {
+      "en": "Under the selected assumptions, Gem/Doce has lower modeled QALYs than BCG, but its INMB remains positive at the selected WTP threshold.",
+      "zh-CN": "在所选假设下，与 BCG 相比，Gem/Doce 的模型估计 QALY 较低，但在所选支付意愿阈值下，INMB 仍为正。"
+    },
+    "summary.combined.pn": {
+      "en": "Under the selected assumptions, Gem/Doce has higher modeled QALYs than BCG, but its INMB is negative at the selected WTP threshold.",
+      "zh-CN": "在所选假设下，与 BCG 相比，Gem/Doce 的模型估计 QALY 更高，但在所选支付意愿阈值下，INMB 为负。"
+    },
+    "summary.combined.nn": {
+      "en": "Under the selected assumptions and WTP threshold, Gem/Doce has lower modeled QALYs and a negative INMB relative to BCG.",
+      "zh-CN": "在所选假设和支付意愿阈值下，与 BCG 相比，Gem/Doce 的模型估计 QALY 较低，INMB 为负。"
+    },
+    "summary.cost.positive": {
+      "en": "Modeled costs are higher for Gem/Doce than for BCG.",
+      "zh-CN": "Gem/Doce 的模型估计成本高于 BCG。"
+    },
+    "summary.cost.negative": {
+      "en": "Modeled costs are lower for Gem/Doce than for BCG.",
+      "zh-CN": "Gem/Doce 的模型估计成本低于 BCG。"
+    },
+    "summary.cost.zero": {
+      "en": "The modeled cost difference is within the existing numerical tolerance of zero.",
+      "zh-CN": "模型估计的成本差异在既有数值容差内接近零。"
+    },
+    "calc.page.title": {
+      "en": "Cost–utility explorer · Gem/Doce Value",
+      "zh-CN": "成本效用分析工具 · Gem/Doce Value"
+    },
+    "calc.title": {
+      "en": "Cost–utility explorer",
+      "zh-CN": "成本效用分析工具"
+    },
+    "calc.subtitle": {
+      "en": "Initial Gem/Doce versus BCG for BCG-naïve, high-risk non-muscle-invasive bladder cancer in China.",
+      "zh-CN": "中国 BCG 初治高危非肌层浸润性膀胱癌患者的初始 Gem/Doce 与 BCG 治疗比较。"
+    },
+    "calc.primary": {
+      "en": "Primary navigation",
+      "zh-CN": "主导航"
+    },
+    "calc.nav.calculator": {
+      "en": "Calculator",
+      "zh-CN": "计算器"
+    },
+    "calc.nav.methods": {
+      "en": "Methods & references",
+      "zh-CN": "方法与引用"
+    },
+    "calc.skip": {
+      "en": "Skip to model settings",
+      "zh-CN": "跳至模型设置"
+    },
+    "calc.jump": {
+      "en": "Results ↓",
+      "zh-CN": "查看结果 ↓"
+    },
+    "calc.reset": {
+      "en": "Reset",
+      "zh-CN": "恢复"
+    },
+    "calc.resetAll": {
+      "en": "Reset all",
+      "zh-CN": "全部恢复"
+    },
+    "calc.resetTitle": {
+      "en": "Restore all manuscript settings",
+      "zh-CN": "恢复论文基准参数"
+    },
+    "calc.defaultValue": {
+      "en": "Baseline value: {value} {unit}",
+      "zh-CN": "基准值为 {value} {unit}"
+    },
+    "calc.resetField": {
+      "en": "Restore baseline value for {field}",
+      "zh-CN": "恢复{field}的基准值"
+    },
+    "calc.loading": {
+      "en": "Loading the model…",
+      "zh-CN": "正在载入模型……"
+    },
+    "calc.bootError": {
+      "en": "The model could not load. Reopen this page from the local preview server and reload it.",
+      "zh-CN": "模型载入失败。请通过本地预览服务重新打开本页并刷新。"
+    },
+    "calc.nojs": {
+      "en": "Enable JavaScript to use the calculator.",
+      "zh-CN": "启用 JavaScript 后可使用计算器。"
+    },
+    "calc.advanced": {
+      "en": "Schedule, prices & files",
+      "zh-CN": "给药、药价与文件"
+    },
+    "calc.scenarioFile": {
+      "en": "Scenario file",
+      "zh-CN": "情景文件"
+    },
+    "calc.saveParams": {
+      "en": "Save parameters",
+      "zh-CN": "保存参数"
+    },
+    "calc.restore": {
+      "en": "Restore file",
+      "zh-CN": "恢复参数文件"
+    },
+    "calc.download": {
+      "en": "Download results",
+      "zh-CN": "下载结果"
+    },
+    "calc.exportHelp": {
+      "en": "CSV results and JSON parameters use the same field names, units and numerical precision in every language.",
+      "zh-CN": "各语言模式导出的 CSV 结果与 JSON 参数使用相同的字段名、单位和数值精度。"
+    },
+    "calc.horizon": {
+      "en": "{years}-year horizon",
+      "zh-CN": "{years} 年时限"
+    },
+    "calc.outcomeHeading": {
+      "en": "Incremental outcomes",
+      "zh-CN": "增量结果"
+    },
+    "calc.direction": {
+      "en": "Gem/Doce minus BCG · discounted outcomes per patient starting treatment",
+      "zh-CN": "Gem/Doce 减 BCG · 每例患者的贴现结果"
+    },
+    "calc.abbrCost": {
+      "en": "Incremental cost (ΔCost)",
+      "zh-CN": "增量成本（ΔCost）"
+    },
+    "calc.abbrQaly": {
+      "en": "Incremental modeled quality-adjusted life-years (ΔQALY)",
+      "zh-CN": "模型估计的增量质量调整生命年（ΔQALY）"
+    },
+    "calc.abbrInmb": {
+      "en": "Incremental net monetary benefit (INMB)",
+      "zh-CN": "增量货币净收益（INMB）"
+    },
+    "calc.metricsKey": {
+      "en": "QALY = quality-adjusted life-year. INMB = incremental net monetary benefit.",
+      "zh-CN": "QALY 为质量调整生命年，INMB 为增量货币净收益。"
+    },
+    "calc.figTabs": {
+      "en": "Model figures",
+      "zh-CN": "模型图表"
+    },
+    "calc.tab.survival": {
+      "en": "HG-RFS curves",
+      "zh-CN": "HG-RFS 曲线"
+    },
+    "calc.tab.price": {
+      "en": "Price thresholds",
+      "zh-CN": "药价阈值"
+    },
+    "calc.tab.rc": {
+      "en": "Direct RC map",
+      "zh-CN": "直接 RC 决策图"
+    },
+    "calc.figure": {
+      "en": "Fig. {number}",
+      "zh-CN": "图 {number}"
+    },
+    "calc.survivalAria": {
+      "en": "Modeled high-grade recurrence-free survival by month. Use the month field for numeric values.",
+      "zh-CN": "模型估计的逐月无高级别复发生存率。在月份输入框查看数值。"
+    },
+    "calc.month": {
+      "en": "Month",
+      "zh-CN": "月份"
+    },
+    "calc.priceContent": {
+      "en": "Combined acquisition cost of gemcitabine and docetaxel per instillation.",
+      "zh-CN": "每次灌注吉西他滨与多西他赛的合计购置费用。"
+    },
+    "calc.refprices": {
+      "en": "Reference prices in CNY per Gem/Doce instillation",
+      "zh-CN": "Gem/Doce 每次灌注的参考联合药价（元）"
+    },
+    "calc.priceAria": {
+      "en": "Equal-cost and zero-INMB prices for both BCG schedules. Values are listed in the table.",
+      "zh-CN": "两种 BCG 计划的等成本和零 INMB 药价，数值见下表。"
+    },
+    "calc.thresholdCaption": {
+      "en": "Threshold price in CNY per Gem/Doce instillation",
+      "zh-CN": "Gem/Doce 每次灌注的阈值药价（元）"
+    },
+    "calc.priceHeader": {
+      "en": "Threshold price",
+      "zh-CN": "阈值药价"
+    },
+    "calc.rcTitle": {
+      "en": "Direct radical cystectomy (RC)",
+      "zh-CN": "直接行根治性膀胱切除术（RC）"
+    },
+    "calc.rcDirections": {
+      "en": "Drag the point or enter each percentage. With the map focused, an arrow key moves the point by one percentage point.",
+      "zh-CN": "可拖动图中点或分别输入两臂百分比。焦点位于图上时，按方向键可移动一个百分点。"
+    },
+    "calc.rcAria": {
+      "en": "Conditional direct RC probabilities and outcomes",
+      "zh-CN": "直接 RC 条件概率与比较结果"
+    },
+    "calc.rcKey": {
+      "en": "Health and economic outcomes",
+      "zh-CN": "健康与经济学结果"
+    },
+    "calc.totals": {
+      "en": "Strategy totals",
+      "zh-CN": "两种策略的总量"
+    },
+    "calc.perPatient": {
+      "en": "Per patient",
+      "zh-CN": "每例患者"
+    },
+    "calc.totalsCaption": {
+      "en": "Discounted outcomes by initial treatment",
+      "zh-CN": "按初始治疗列示的贴现结果"
+    },
+    "calc.strategies": {
+      "en": "Initial strategy",
+      "zh-CN": "初始治疗策略"
+    },
+    "calc.costCny": {
+      "en": "Cost (CNY)",
+      "zh-CN": "成本（元）"
+    },
+    "calc.qalyTitle": {
+      "en": "Modeled QALYs",
+      "zh-CN": "模型估计 QALY"
+    },
+    "calc.breakdown": {
+      "en": "Cost, QALY and event breakdown",
+      "zh-CN": "成本、QALY 与事件分解"
+    },
+    "calc.methodNote": {
+      "en": "Outcomes cover {years} years from the first instillation. Costs and QALYs are discounted at {rate}% annually. The modeled population excludes very-high-risk disease.",
+      "zh-CN": "自首次灌注起计算 {years} 年的结果，成本和 QALY 的年贴现率均为 {rate}%。模型不纳入极高危患者。"
+    },
+    "calc.footer": {
+      "en": "Deterministic research model",
+      "zh-CN": "确定性研究模型"
+    },
+    "calc.evidence.mcelree": {
+      "en": "Garman’s Gem/Doce curve with McElree’s adjusted hazard ratio for the conditional BCG comparator.",
+      "zh-CN": "以 Garman 的 Gem/Doce 曲线为基础，应用 McElree 的调整后风险比（HR）推算条件 BCG 比较曲线。"
+    },
+    "calc.evidence.refugia": {
+      "en": "Garman’s Gem/Doce curve with Refugia’s interval hazard ratios for the conditional BCG comparator.",
+      "zh-CN": "以 Garman 的 Gem/Doce 曲线为基础，应用 Refugia 的分段风险比（HR）推算条件 BCG 比较曲线。"
+    },
+    "calc.gemHelp": {
+      "en": "Combined drug cost per instillation, including crossover salvage. Both presets use domestic docetaxel.",
+      "zh-CN": "每次灌注的联合药费，同时用于交叉挽救治疗。两档预设均采用国产多西他赛。"
+    },
+    "calc.bcgDoseUnit": {
+      "en": "CNY/{mg} mg",
+      "zh-CN": "元/{mg} mg"
+    },
+    "calc.gemUnit": {
+      "en": "CNY/instillation",
+      "zh-CN": "元/次灌注"
+    },
+    "calc.rcGem": {
+      "en": "After initial Gem/Doce",
+      "zh-CN": "初始 Gem/Doce 后"
+    },
+    "calc.rcBcg": {
+      "en": "After initial BCG",
+      "zh-CN": "初始 BCG 后"
+    },
+    "calc.rcHelpGem": {
+      "en": "Direct RC among eligible patients who reach the decision point after a first recurrence following initial Gem/Doce.",
+      "zh-CN": "初始 Gem/Doce 后，符合条件且首次复发后到达决策点者中直接行 RC 的比例。"
+    },
+    "calc.rcHelpBcg": {
+      "en": "Direct RC among eligible patients who reach the decision point after a first recurrence following initial BCG.",
+      "zh-CN": "初始 BCG 后，符合条件且首次复发后到达决策点者中直接行 RC 的比例。"
+    },
+    "calc.wtp": {
+      "en": "Willingness-to-pay threshold (WTP)",
+      "zh-CN": "支付意愿阈值（WTP）"
+    },
+    "calc.preset": {
+      "en": "{field} preset",
+      "zh-CN": "{field}预设"
+    },
+    "calc.preset.domestic": {
+      "en": "Domestic",
+      "zh-CN": "国产"
+    },
+    "calc.preset.imported": {
+      "en": "Imported",
+      "zh-CN": "进口"
+    },
+    "calc.preset.hospital": {
+      "en": "Hospital",
+      "zh-CN": "院内"
+    },
+    "calc.preset.pharmacy": {
+      "en": "Pharmacy",
+      "zh-CN": "药房"
+    },
+    "calc.preset.custom": {
+      "en": "Custom",
+      "zh-CN": "自定义"
+    },
+    "calc.slider": {
+      "en": "{field} slider ({unit})",
+      "zh-CN": "{field}滑块（{unit}）"
+    },
+    "calc.range": {
+      "en": "Enter a value from {min} to {max} {unit}.",
+      "zh-CN": "请输入 {min} 至 {max} {unit}范围内的数值。"
+    },
+    "calc.inputError": {
+      "en": "Results are paused. Check {fields}.",
+      "zh-CN": "结果已暂停显示。请检查{fields}。"
+    },
+    "calc.resultError": {
+      "en": "Model results are unavailable for these settings. Check the parameters or restore the baseline.",
+      "zh-CN": "当前设置无法生成有效的模型结果。请检查参数或恢复基准设置。"
+    },
+    "calc.breakCost": {
+      "en": "Discounted cost (CNY per patient)",
+      "zh-CN": "贴现成本（元/例）"
+    },
+    "calc.breakQaly": {
+      "en": "Discounted modeled QALYs per patient",
+      "zh-CN": "每例患者的贴现 QALY"
+    },
+    "calc.breakEvents": {
+      "en": "Cumulative modeled events per 100 patients starting treatment",
+      "zh-CN": "模拟累积事件数（每 100 例初始治疗患者）"
+    },
+    "calc.component": {
+      "en": "Component",
+      "zh-CN": "分项"
+    },
+    "calc.allPrices": {
+      "en": "All prices",
+      "zh-CN": "所有价格"
+    },
+    "calc.noRoot": {
+      "en": "No finite threshold",
+      "zh-CN": "无有限阈值"
+    },
+    "calc.above": {
+      "en": "Above input range",
+      "zh-CN": "高于输入范围"
+    },
+    "calc.below": {
+      "en": "Below input range",
+      "zh-CN": "低于输入范围"
+    },
+    "calc.monthErr": {
+      "en": "Enter a month from {min} to {max} in steps of {step}.",
+      "zh-CN": "请输入 {min} 至 {max} 之间的月份，步长为 {step} 个月。"
+    },
+    "calc.curveMcElree": {
+      "en": "McElree’s adjusted hazard ratio determines the conditional BCG curve.",
+      "zh-CN": "条件 BCG 曲线由 McElree 的调整后风险比（HR）推算。"
+    },
+    "calc.curveRefugia": {
+      "en": "The Refugia comparator carries the second-year hazard ratio forward after month {month}.",
+      "zh-CN": "Refugia 比较曲线在第 {month} 个月后延用第二年的风险比（HR）。"
+    },
+    "calc.curveTail": {
+      "en": "The Gem/Doce curve is extrapolated beyond month {month}. HG-RFS and the cumulative incidence of high-grade recurrence with competing events are different measures.",
+      "zh-CN": "Gem/Doce 曲线在第 {month} 个月后外推。HG-RFS 与考虑竞争事件后计算的高级别复发累积发生率是两种不同的指标。"
+    },
+    "calc.priceRef": {
+      "en": "Manuscript reference settings.",
+      "zh-CN": "论文基准设置。"
+    },
+    "calc.priceCustom": {
+      "en": "Thresholds at the current settings.",
+      "zh-CN": "当前设置下的阈值。"
+    },
+    "calc.priceNote": {
+      "en": "BCG costs {bcgPrice} CNY/120 mg. Conditional direct RC after first HG recurrence is {rcGem}% for initial Gem/Doce and {rcBcg}% for initial BCG. WTP is {wtp} CNY/QALY. Only thresholds within the displayed Gem/Doce price range are plotted.",
+      "zh-CN": "BCG 药价为 {bcgPrice} 元/120 mg；首次 HG 复发后直接 RC 的条件概率为初始 Gem/Doce {rcGem}%、初始 BCG {rcBcg}%；WTP 为 {wtp} 元/QALY。图中仅标注所显示 Gem/Doce 药价区间内的阈值。"
+    },
+    "calc.rcPoint": {
+      "en": "Selected point in region {region}. Per patient, ΔCost = {cost} CNY, ΔQALY = {qaly} and INMB = {inmb} CNY.",
+      "zh-CN": "当前点位于区域 {region}。每例患者的 ΔCost 为 {cost} 元、ΔQALY 为 {qaly}、INMB 为 {inmb} 元。"
+    },
+    "calc.rcCustom": {
+      "en": "Recalculated for BCG{plan} at the selected prices and WTP.",
+      "zh-CN": "按当前 BCG{plan} 方案、药价及 WTP 重新计算。"
+    },
+    "calc.qalyOff": {
+      "en": "The ΔQALY = 0 boundary lies outside this map.",
+      "zh-CN": "ΔQALY = 0 的边界在图示范围外。"
+    },
+    "calc.summary": {
+      "en": "Compared with BCG, Gem/Doce has {cost} and {health} in this model. At a WTP of {wtp} CNY/QALY, {money}.",
+      "zh-CN": "模型结果显示，与 BCG 相比，Gem/Doce {cost}，{health}；WTP 为 {wtp} 元/QALY 时，{money}。"
+    },
+    "calc.cost.positive": {
+      "en": "higher costs",
+      "zh-CN": "成本更高"
+    },
+    "calc.cost.negative": {
+      "en": "lower costs",
+      "zh-CN": "成本更低"
+    },
+    "calc.cost.zero": {
+      "en": "a cost difference close to zero",
+      "zh-CN": "成本差异接近零"
+    },
+    "calc.health.positive": {
+      "en": "higher QALYs",
+      "zh-CN": "QALY 更高"
+    },
+    "calc.health.negative": {
+      "en": "lower QALYs",
+      "zh-CN": "QALY 更低"
+    },
+    "calc.health.zero": {
+      "en": "a QALY difference close to zero",
+      "zh-CN": "QALY 差异接近零"
+    },
+    "calc.money.positive": {
+      "en": "INMB is positive",
+      "zh-CN": "INMB 为正"
+    },
+    "calc.money.negative": {
+      "en": "INMB is negative",
+      "zh-CN": "INMB 为负"
+    },
+    "calc.money.zero": {
+      "en": "INMB is close to zero",
+      "zh-CN": "INMB 接近零"
+    },
+    "calc.nearZero": {
+      "en": "Zero is classified using numerical tolerance and does not imply clinical equivalence.",
+      "zh-CN": "零值分类使用计算中的数值容差，不表示临床等效。"
+    },
+    "calc.import.large": {
+      "en": "Choose a scenario JSON file of 100 KB or less.",
+      "zh-CN": "请选择不超过 100 KB 的情景 JSON 文件。"
+    },
+    "calc.import.schema": {
+      "en": "This file uses an unsupported scenario format or model version.",
+      "zh-CN": "此文件的情景格式或模型版本不受支持。"
+    },
+    "calc.import.syntax": {
+      "en": "Choose a valid scenario JSON file.",
+      "zh-CN": "请选择有效的情景 JSON 文件。"
+    },
+    "calc.import.object": {
+      "en": "The file must contain a parameters object.",
+      "zh-CN": "文件必须含有参数对象。"
+    },
+    "calc.import.unsupported": {
+      "en": "Unsupported parameter: {field}.",
+      "zh-CN": "不支持参数 {field}。"
+    },
+    "calc.import.missing": {
+      "en": "Missing parameter: {field}.",
+      "zh-CN": "缺少参数 {field}。"
+    },
+    "calc.import.evidence": {
+      "en": "Choose a validated Garman-based comparator.",
+      "zh-CN": "请选择经过核验的 Garman 比较证据情景。"
+    },
+    "calc.import.plan": {
+      "en": "Choose a validated BCG19 or BCG27 schedule.",
+      "zh-CN": "请选择经过核验的 BCG19 或 BCG27 给药方案。"
+    },
+    "calc.import.range": {
+      "en": "{field} must be a number from {min} to {max}.",
+      "zh-CN": "{field}须为 {min} 至 {max} 之间的数值。"
+    },
+    "calc.import.failed": {
+      "en": "Could not read this scenario file.",
+      "zh-CN": "无法读取此情景文件。"
+    },
+    "calc.restored": {
+      "en": "Parameters restored.",
+      "zh-CN": "已恢复文件中的参数。"
+    },
+    "calc.baselineRestored": {
+      "en": "Manuscript settings restored.",
+      "zh-CN": "已恢复论文基准设置。"
+    },
+    "component.initial_instillation_drugs": {
+      "en": "Initial instillation drugs",
+      "zh-CN": "初始灌注药费"
+    },
+    "component.initial_instillation_procedure": {
+      "en": "Initial instillation procedure",
+      "zh-CN": "初始灌注操作费"
+    },
+    "component.initial_outpatient_consultation": {
+      "en": "Initial outpatient consultation",
+      "zh-CN": "初始门诊诊查费"
+    },
+    "component.crossover_salvage_induction_drugs": {
+      "en": "Crossover salvage induction drugs",
+      "zh-CN": "交叉挽救诱导灌注药费"
+    },
+    "component.salvage_instillation_procedure": {
+      "en": "Salvage instillation procedure",
+      "zh-CN": "挽救灌注操作费"
+    },
+    "component.salvage_outpatient_consultation": {
+      "en": "Salvage outpatient consultation",
+      "zh-CN": "挽救门诊诊查费"
+    },
+    "component.other_salvage_induction": {
+      "en": "Other salvage induction",
+      "zh-CN": "其他挽救诱导费用"
+    },
+    "component.recurrence_related_turbt_admission": {
+      "en": "Recurrence-related TURBT admission",
+      "zh-CN": "复发相关经尿道膀胱肿瘤切除术（TURBT）住院费"
+    },
+    "component.repeat_turbt_admission": {
+      "en": "Repeat TURBT admission",
+      "zh-CN": "再次 TURBT 住院费"
+    },
+    "component.radical_cystectomy_admission": {
+      "en": "Radical cystectomy admission",
+      "zh-CN": "根治性膀胱切除术住院费"
+    },
+    "component.surveillance_cystoscopy": {
+      "en": "Surveillance cystoscopy",
+      "zh-CN": "随访膀胱镜检查"
+    },
+    "component.surveillance_cytology": {
+      "en": "Surveillance cytology",
+      "zh-CN": "随访尿细胞学检查"
+    },
+    "component.upper_tract_imaging": {
+      "en": "Upper tract imaging",
+      "zh-CN": "上尿路影像学检查"
+    },
+    "component.adverse_event_care": {
+      "en": "Adverse event care",
+      "zh-CN": "不良事件处理"
+    },
+    "component.residual_bladder_preserving_care": {
+      "en": "Residual bladder-preserving care",
+      "zh-CN": "保膀胱期其他照护成本（模型假设）"
+    },
+    "component.residual_post_cystectomy_care": {
+      "en": "Residual post-cystectomy care",
+      "zh-CN": "膀胱切除术后其他照护成本（模型假设）"
+    },
+    "component.residual_muscle_invasive_disease_care": {
+      "en": "Residual muscle-invasive disease care",
+      "zh-CN": "肌层浸润期其他照护成本（模型假设）"
+    },
+    "component.residual_metastatic_disease_care": {
+      "en": "Residual metastatic disease care",
+      "zh-CN": "转移期其他照护成本（模型假设）"
+    },
+    "component.terminal_care": {
+      "en": "Terminal care",
+      "zh-CN": "终末期照护"
+    },
+    "component.additional_special_handling": {
+      "en": "Additional special handling",
+      "zh-CN": "额外特殊处理费"
+    },
+    "component.initially_free_of_high_grade_recurrence": {
+      "en": "Initially free of high-grade recurrence",
+      "zh-CN": "初始治疗后无高级别复发"
+    },
+    "component.first_high_grade_episode": {
+      "en": "First high-grade episode",
+      "zh-CN": "首次高级别复发"
+    },
+    "component.bladder_preserving_salvage": {
+      "en": "Bladder-preserving salvage",
+      "zh-CN": "保膀胱挽救治疗"
+    },
+    "component.salvage_failure": {
+      "en": "Salvage failure",
+      "zh-CN": "挽救治疗失败"
+    },
+    "component.muscle_invasive_disease_before_cystectomy": {
+      "en": "Muscle-invasive disease before cystectomy",
+      "zh-CN": "膀胱切除术前的肌层浸润性疾病"
+    },
+    "component.after_cystectomy": {
+      "en": "After cystectomy",
+      "zh-CN": "膀胱切除术后"
+    },
+    "component.metastatic_disease": {
+      "en": "Metastatic disease",
+      "zh-CN": "转移性疾病"
+    },
+    "component.death": {
+      "en": "Death",
+      "zh-CN": "死亡"
+    },
+    "component.turbt_and_repeat_turbt_loss": {
+      "en": "TURBT and repeat TURBT loss",
+      "zh-CN": "TURBT 及再次 TURBT 的 QALY 损失"
+    },
+    "component.cystectomy_loss": {
+      "en": "Cystectomy loss",
+      "zh-CN": "膀胱切除术的 QALY 损失"
+    },
+    "component.additional_metastasis_loss": {
+      "en": "Additional metastasis loss",
+      "zh-CN": "转移的额外 QALY 损失"
+    },
+    "component.additional_initial_instillation_loss": {
+      "en": "Additional initial instillation loss",
+      "zh-CN": "初始灌注的额外 QALY 损失"
+    },
+    "component.additional_salvage_instillation_loss": {
+      "en": "Additional salvage instillation loss",
+      "zh-CN": "挽救灌注的额外 QALY 损失"
+    },
+    "component.grade_specific_adverse_event_loss": {
+      "en": "Grade-specific adverse event loss",
+      "zh-CN": "按不良事件分级的 QALY 损失"
+    },
+    "component.year_1_first_high_grade_recurrence": {
+      "en": "Year 1 · First high-grade recurrence",
+      "zh-CN": "第 1 年 · 首次高级别复发"
+    },
+    "component.year_1_progression_to_muscle_invasive_disease": {
+      "en": "Year 1 · Progression to muscle-invasive disease",
+      "zh-CN": "第 1 年 · 进展为肌层浸润性疾病"
+    },
+    "component.year_1_radical_cystectomy": {
+      "en": "Year 1 · Radical cystectomy",
+      "zh-CN": "第 1 年 · 根治性膀胱切除术"
+    },
+    "component.year_1_all_cause_death": {
+      "en": "Year 1 · All-cause death",
+      "zh-CN": "第 1 年 · 全因死亡"
+    },
+    "component.year_3_first_high_grade_recurrence": {
+      "en": "Year 3 · First high-grade recurrence",
+      "zh-CN": "第 3 年 · 首次高级别复发"
+    },
+    "component.year_3_progression_to_muscle_invasive_disease": {
+      "en": "Year 3 · Progression to muscle-invasive disease",
+      "zh-CN": "第 3 年 · 进展为肌层浸润性疾病"
+    },
+    "component.year_3_radical_cystectomy": {
+      "en": "Year 3 · Radical cystectomy",
+      "zh-CN": "第 3 年 · 根治性膀胱切除术"
+    },
+    "component.year_3_all_cause_death": {
+      "en": "Year 3 · All-cause death",
+      "zh-CN": "第 3 年 · 全因死亡"
+    },
+    "component.year_5_first_high_grade_recurrence": {
+      "en": "Year 5 · First high-grade recurrence",
+      "zh-CN": "第 5 年 · 首次高级别复发"
+    },
+    "component.year_5_progression_to_muscle_invasive_disease": {
+      "en": "Year 5 · Progression to muscle-invasive disease",
+      "zh-CN": "第 5 年 · 进展为肌层浸润性疾病"
+    },
+    "component.year_5_radical_cystectomy": {
+      "en": "Year 5 · Radical cystectomy",
+      "zh-CN": "第 5 年 · 根治性膀胱切除术"
+    },
+    "component.year_5_all_cause_death": {
+      "en": "Year 5 · All-cause death",
+      "zh-CN": "第 5 年 · 全因死亡"
+    },
+    "calc.regimenShort": {
+      "en": "{n} instillations",
+      "zh-CN": "{n} 次灌注"
+    },
+    "calc.residualNote": {
+      "en": "Other care costs use investigator-specified budgets rather than directly observed costs.",
+      "zh-CN": "其他照护成本采用研究者设定的预算，非直接观测费用。"
+    },
+    "calc.roundingNote": {
+      "en": "Incremental results use unrounded values and may differ slightly from differences calculated from the rounded values shown.",
+      "zh-CN": "注：增量使用未舍入数值计算，与表中已舍入数值直接相减可能存在末位差异。"
+    },
+    "plot.survival.tail": {
+      "en": "Gem/Doce extrapolation",
+      "zh-CN": "Gem/Doce 外推段"
+    },
+    "plot.price.domestic": {
+      "en": "Domestic gemcitabine",
+      "zh-CN": "国产吉西他滨"
+    },
+    "plot.price.imported": {
+      "en": "Imported gemcitabine",
+      "zh-CN": "进口吉西他滨"
+    },
+    "plot.price.custom": {
+      "en": "Custom price",
+      "zh-CN": "自定义药价"
+    },
+    "plot.price.selected": {
+      "en": "(current)",
+      "zh-CN": "（当前）"
+    },
+    "plot.price.cost_zero": {
+      "en": "ΔCost = 0",
+      "zh-CN": "ΔCost = 0"
+    },
+    "plot.price.inmb_zero": {
+      "en": "INMB = 0",
+      "zh-CN": "INMB = 0"
+    },
+    "plot.price.x_short": {
+      "en": "Gem/Doce drug price (CNY/instillation)",
+      "zh-CN": "Gem/Doce 联合药费（元/次灌注）"
+    },
+    "methods.title": {
+      "en": "Methods & references · Gem/Doce Value",
+      "zh-CN": "方法与参考文献 · Gem/Doce Value"
+    },
+    "methods.skip": {
+      "en": "Skip to methods",
+      "zh-CN": "跳至方法正文"
+    },
+    "methods.contact.title": {
+      "en": "Contact",
+      "zh-CN": "联系与反馈"
+    },
+    "methods.contact.intro": {
+      "en": "For questions or feedback about the model or website, please contact:",
+      "zh-CN": "如对模型或网页使用有疑问或建议，请联系："
+    },
+    "methods.contact.affiliation": {
+      "en": "Daqing Oilfield General Hospital, China",
+      "zh-CN": "大庆油田总医院，中国"
+    },
+    "methods.intro": {
+      "en": "This cohort model compares initial intravesical gemcitabine–docetaxel (Gem/Doce) with bacillus Calmette–Guérin (BCG) in BCG-naïve patients with high-risk non-muscle-invasive bladder cancer (NMIBC), excluding very-high-risk disease. From the Chinese healthcare-system perspective, it estimates direct medical costs and quality-adjusted life-years (QALYs) per patient starting initial induction treatment, with follow-up beginning at the first instillation.",
+      "zh-CN": "本队列模型比较初始吉西他滨序贯多西他赛（Gem/Doce）与卡介苗（BCG）膀胱灌注。研究对象为 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌（NMIBC）患者，不包括极高危患者。模型从中国卫生系统视角估计直接医疗成本和质量调整生命年（QALY），自首次灌注起模拟，以开始初始诱导灌注的全体患者为分母计算人均结果。"
+    },
+    "methods.reading": {
+      "en": "Interpreting differences",
+      "zh-CN": "如何解读两组差值"
+    },
+    "methods.direction": {
+      "en": "All differences are calculated as initial Gem/Doce minus initial BCG. In the model, a negative ΔCost means lower costs and a positive ΔQALY means higher QALYs. Cost savings can also accompany a loss of QALYs.",
+      "zh-CN": "所有差值均按初始 Gem/Doce 减初始 BCG 计算。模型中，ΔCost 为负表示成本较低，ΔQALY 为正表示 QALY 较高。费用节省也可能伴随 QALY 损失。"
+    },
+    "methods.interpretInmb": {
+      "en": "INMB = WTP × ΔQALY − ΔCost, where WTP is the willingness-to-pay threshold per additional QALY. Positive INMB indicates higher net monetary benefit for Gem/Doce than for BCG at the selected WTP and under the model assumptions.",
+      "zh-CN": "INMB = WTP × ΔQALY − ΔCost，其中 WTP 为每增加一个 QALY 的支付意愿阈值。INMB 为正表示在当前 WTP 和模型假设下，Gem/Doce 相对于 BCG 的增量货币净收益为正。"
+    },
+    "methods.recurrence": {
+      "en": "Evidence for recurrence",
+      "zh-CN": "复发风险的证据来源"
+    },
+    "methods.garman": {
+      "en": "In Garman’s single-arm phase 2 study, {n} patients were evaluable. High-grade recurrence-free survival (HG-RFS) was {s1}%, {s2}% and {s3}% at months {m1}, {m2} and {m3}. The model assumes a constant hazard within each interval and extends the month {m2}–{m3} hazard through month {end}. Both comparisons use this Gem/Doce curve.",
+      "zh-CN": "Garman 的单臂 2 期研究有 {n} 名可评估患者，第 {m1}、{m2} 和 {m3} 个月的无高级别复发生存率（HG-RFS）分别为 {s1}%、{s2}% 和 {s3}%。模型假设各区间内危险率恒定，并将第 {m2} 至 {m3} 个月的危险率延用至第 {end} 个月。两个比较情景共用这条 Gem/Doce 曲线。"
+    },
+    "methods.mcelree": {
+      "en": "Garman–McElree. The model divides the Gem/Doce hazard by McElree’s adjusted hazard ratio for Gem/Doce versus BCG ({hr}) to obtain the BCG hazard. In that retrospective cohort, {withInterferon} of {bcgPatients} patients receiving BCG also received interferon-α2b.",
+      "zh-CN": "Garman–McElree：模型将 Gem/Doce 危险率除以 McElree 研究中 Gem/Doce 相对 BCG 的调整后风险比（hazard ratio，HR = {hr}），推算 BCG 危险率。在该回顾性队列的 {bcgPatients} 名 BCG 治疗患者中，{withInterferon} 名同时接受了干扰素 α2b。"
+    },
+    "methods.refugia": {
+      "en": "Garman–Refugia. The model derives interval hazard ratios from HG-RFS at months {m1} and {m2} in both treatment groups in Refugia’s study. It carries the second-year ratio forward after month {m2}. Only {atRisk} patients in the Gem/Doce arm remained at risk at month {m2}.",
+      "zh-CN": "Garman–Refugia：模型根据 Refugia 研究两组在第 {m1} 和 {m2} 个月的 HG-RFS 推算分段风险比（HR），第 {m2} 个月后延用第二年的 HR。至第 {m2} 个月，Gem/Doce 组仍处于风险集的患者仅余 {atRisk} 人。"
+    },
+    "methods.transfer": {
+      "en": "These conditional BCG curves apply relative effects across studies with different populations, outcomes and treatments. The source cohorts did not consistently distinguish very-high-risk disease. The HG-RFS chart shows inputs to the model. The modeled number of first high-grade recurrences also accounts for competing death and cystectomy before recurrence.",
+      "zh-CN": "这些条件 BCG 曲线将相对效应应用于不同研究。各研究的人群、结局和治疗方案存在差异，也未一致区分极高危患者。HG-RFS 图展示模型输入曲线；计算首次高级别复发事件数时，模型另行考虑死亡和复发前膀胱切除的竞争风险。"
+    },
+    "methods.course": {
+      "en": "Disease course and treatment",
+      "zh-CN": "疾病进程与治疗路径"
+    },
+    "methods.states": {
+      "en": "The deterministic model starts at the first induction instillation. It advances in {step}-month steps and summarizes results quarterly. Its eight states are initially free of high-grade recurrence, first high-grade recurrence awaiting a decision, disease controlled with salvage treatment, salvage failure, preoperative muscle-invasive bladder cancer (MIBC), survival after radical cystectomy (RC), metastatic disease and death. After RC, the model tracks outcomes by surgical indication.",
+      "zh-CN": "确定性模型从首次诱导灌注开始，以 {step} 个月为步长，并按季度汇总。八个状态为初始治疗后无高级别复发、首次高级别复发后待决策、挽救治疗后疾病受控、挽救失败、术前肌层浸润性膀胱癌（MIBC）、根治性膀胱切除术（RC）后生存、转移性疾病和死亡。模型在 RC 后继续区分手术指征。"
+    },
+    "methods.rcPath": {
+      "en": "Patients with MIBC at first high-grade recurrence enter the muscle-invasive pathway. For surgically eligible patients with non-muscle-invasive recurrence, the model assumes a mean of {wait} months to a treatment decision. Those who reach that point and do not undergo direct RC cross over to the other intravesical regimen. Total RC counts include surgery through other pathways.",
+      "zh-CN": "首次高级别复发已伴肌层浸润的患者进入肌层浸润路径。对于复发未伴肌层浸润且符合手术条件的患者，模型假设从复发至治疗决策平均用时 {wait} 个月。在到达决策点的人群中，未直接接受 RC 者改用另一组的膀胱灌注方案进行挽救治疗。累计 RC 数还包括经其他路径接受手术的人次。"
+    },
+    "methods.resection": {
+      "en": "At day {day}, {repeat}% of eligible first recurrences or salvage failures still awaiting management incur costs and a temporary utility loss from repeat transurethral resection. Resection does not change modeled stage or treatment allocation. The investigators specified several downstream risks and residual care costs.",
+      "zh-CN": "对首次高级别复发或挽救失败后第 {day} 天仍待处置且有再次经尿道切除指征的事件，模型按 {repeat}% 的执行率计入再次切除费用和短期效用损失。模型中的分期与治疗分配不因此改变。部分后续风险和剩余照护费用由研究者设定。"
+    },
+    "methods.prices": {
+      "en": "Drug prices and decision thresholds",
+      "zh-CN": "药价与决策阈值"
+    },
+    "methods.schedules": {
+      "en": "The planned courses comprise {gdDoses} Gem/Doce instillations and either {longPlan} or {shortPlan} BCG instillations. The model keeps recurrence hazards fixed across the two BCG schedules to isolate delivery costs. Their comparative clinical efficacy remains uncertain. Expected doses reflect time on treatment, recurrence and competing events.",
+      "zh-CN": "Gem/Doce 计划灌注 {gdDoses} 次，BCG 计划灌注 {longPlan} 或 {shortPlan} 次。模型保持两种 BCG 疗程的复发危险率相同，仅比较给药成本差异，不据此认定临床等效。预期用量取决于持续治疗时间、复发和竞争事件。"
+    },
+    "methods.pricing": {
+      "en": "The Gem/Doce price covers both drugs per instillation. Both presets use domestic docetaxel. The BCG price is per {dose} mg dose. Each drug price applies to initial treatment and crossover salvage induction. The model costs instillation services and clinic visits separately. The reference scenario includes residual care costs during salvage and {salvage} planned salvage induction doses.",
+      "zh-CN": "Gem/Doce 药价为每次灌注两种药物的合计购置费用，两档预设均使用国产多西他赛。BCG 药价以每 {dose} mg 剂量计。相应药价同时用于初始治疗和交叉挽救诱导治疗。灌注操作费和门诊费单独计算。基准情景还计入挽救期间的剩余照护费用，并按计划 {salvage} 次挽救诱导灌注计价。"
+    },
+    "methods.boundaries": {
+      "en": "The equal-cost threshold is the combined Gem/Doce price at which ΔCost = 0. The zero-INMB threshold is the price at which INMB = 0 at the selected WTP. Regions on the RC map show the signs of ΔQALY and INMB for each pair of arm-specific probabilities. The area of a region does not estimate the probability of that outcome.",
+      "zh-CN": "等成本阈值是使 ΔCost = 0 的 Gem/Doce 每次灌注联合药价。零 INMB 阈值是在所选 WTP 下使 INMB = 0 的同一药价指标。RC 图各区域展示两臂条件概率取不同组合时 ΔQALY 和 INMB 的符号，区域面积不代表概率。"
+    },
+    "methods.extension": {
+      "en": "Figure 2 in the manuscript uses BCG{longPlan}. The calculator also supports the separately verified BCG{shortPlan} cost schedule on the RC map. In the interactive model, costs and QALYs are discounted at {discount}% per year over {years} years. The table below lists separately verified time horizons and discount rates.",
+      "zh-CN": "投稿图 2 使用 BCG{longPlan}。网页 RC 图还支持另行核验的 BCG{shortPlan} 给药成本情景。交互模型的时限为 {years} 年，成本和 QALY 均按年率 {discount}% 贴现。其他已核验时限和贴现率的固定组合见下表。"
+    },
+    "methods.time": {
+      "en": "Time horizon and discount rate",
+      "zh-CN": "分析时限与贴现率"
+    },
+    "methods.fixed": {
+      "en": "Online Resource 1, Table S3C. These fixed comparisons use {gdDoses} planned Gem/Doce and {longPlan} planned BCG instillations. Hospital BCG costs CNY {bcgPrice} per {dose} mg. Conditional direct RC is {rc}% in each arm, and WTP is CNY {wtp}/QALY. The selected annual discount rate applies to costs and QALYs. Combined drug costs per Gem/Doce instillation are CNY {domestic} with domestic gemcitabine and CNY {imported} with imported gemcitabine.",
+      "zh-CN": "固定情景取自在线补充材料 1 的表 S3C。Gem/Doce 和 BCG 分别计划灌注 {gdDoses} 次和 {longPlan} 次，院内 BCG 药价为每 {dose} mg 人民币 {bcgPrice} 元。两臂直接 RC 的条件概率均为 {rc}%，WTP 为 {wtp} 元/QALY。所选年贴现率同时用于成本和 QALY。采用国产或进口吉西他滨时，Gem/Doce 每次灌注的联合药费分别为 {domestic} 元和 {imported} 元。"
+    },
+    "methods.selector": {
+      "en": "Comparative evidence and gemcitabine source",
+      "zh-CN": "比较证据情景与吉西他滨来源"
+    },
+    "methods.caption.domestic": {
+      "en": "{evidence} with domestic gemcitabine. Per-patient differences, Gem/Doce minus BCG.",
+      "zh-CN": "{evidence}，国产吉西他滨。每例患者的差值，按 Gem/Doce 减 BCG 计算。"
+    },
+    "methods.caption.imported": {
+      "en": "{evidence} with imported gemcitabine. Per-patient differences, Gem/Doce minus BCG.",
+      "zh-CN": "{evidence}，进口吉西他滨。每例患者的差值，按 Gem/Doce 减 BCG 计算。"
+    },
+    "methods.months": {
+      "en": "Months",
+      "zh-CN": "月数"
+    },
+    "methods.rate": {
+      "en": "Annual rate",
+      "zh-CN": "年贴现率"
+    },
+    "methods.deltaCost": {
+      "en": "ΔCost (CNY)",
+      "zh-CN": "Δ成本（元）"
+    },
+    "methods.deltaQaly": {
+      "en": "ΔQALY",
+      "zh-CN": "ΔQALY"
+    },
+    "methods.inmb": {
+      "en": "INMB (CNY)",
+      "zh-CN": "INMB（元）"
+    },
+    "methods.horizonNote": {
+      "en": "Month {m3} is the last reported Garman landmark. The Garman–Refugia comparison carries the second-year hazard ratio forward from month {m2}. Longer follow-up changes the time spent in each health state, treatment exposure and downstream costs.",
+      "zh-CN": "第 {m3} 个月是 Garman 研究最后一个报告的时间点。Garman–Refugia 情景在第 {m2} 个月后延用第二年的风险比（HR）。延长分析时限会改变各健康状态的停留时间、治疗暴露和后续费用。"
+    },
+    "methods.sources": {
+      "en": "Study and references",
+      "zh-CN": "研究与参考文献"
+    },
+    "methods.submission.title": {
+      "en": "When Could Gemcitabine–Docetaxel Offer Value over BCG? A Five-Year Cost–Utility and Decision-Threshold Analysis for BCG-Naïve High-Risk Non-Muscle-Invasive Bladder Cancer in China.",
+      "zh-CN": "吉西他滨序贯多西他赛在何种条件下比 BCG 更具经济价值？中国 BCG 初治高危非肌层浸润性膀胱癌的五年成本–效用与决策阈值分析。"
+    },
+    "methods.version": {
+      "en": "Calculator model version {version}.",
+      "zh-CN": "计算器模型版本 {version}。"
+    },
+    "methods.garman.title": {
+      "en": "Phase 2 Trial of Intravesical Gemcitabine and Docetaxel as First-Line Treatment of Bacillus Calmette-Guérin–Naïve Nonmuscle-Invasive Urothelial Carcinoma: Updated, 3-Year Outcomes.",
+      "zh-CN": "吉西他滨和多西他赛膀胱灌注一线治疗既往未接受 BCG 的非肌层浸润性尿路上皮癌：2 期试验三年随访结果。"
+    },
+    "methods.mcelree.title": {
+      "en": "Comparison of Sequential Intravesical Gemcitabine and Docetaxel vs Bacillus Calmette-Guérin for the Treatment of Patients With High-Risk Non-Muscle-Invasive Bladder Cancer.",
+      "zh-CN": "吉西他滨序贯多西他赛与卡介苗膀胱灌注治疗高危非肌层浸润性膀胱癌的比较。"
+    },
+    "methods.refugia.title": {
+      "en": "Sequential Intravesical Chemotherapy for Treatment Naïve, High-Risk Non-Muscle Invasive Bladder Cancer: Oncologic Outcomes, Tolerance, and Comparison to Contemporary Controls.",
+      "zh-CN": "序贯膀胱灌注化疗治疗初治高危非肌层浸润性膀胱癌：肿瘤学结局、耐受性及与同期对照的比较。"
+    },
+    "methods.yu.title": {
+      "en": "The efficacy of intravesical instillation of domestic BCG versus epirubicin in the prevention of recurrence of intermediate-risk or high-risk non-muscular invasive bladder cancer and predictive factors of BCG instillation: a randomized, controlled, multi-center clinical trial with 2 years’ follow-up.",
+      "zh-CN": "国产卡介苗与表柔比星膀胱灌注预防中、高危非肌层浸润性膀胱癌复发的疗效及卡介苗灌注疗效预测因素：随访两年的多中心随机对照试验。"
+    },
+    "methods.yu.schedule": {
+      "en": "Source for the BCG{shortPlan} schedule.",
+      "zh-CN": "BCG{shortPlan} 计划疗程的来源。"
+    },
+    "methods.return": {
+      "en": "Return to calculator",
+      "zh-CN": "返回计算器"
+    },
+    "methods.product.domestic": {
+      "en": "Domestic",
+      "zh-CN": "国产"
+    },
+    "methods.product.imported": {
+      "en": "Imported",
+      "zh-CN": "进口"
+    },
+    "methods.noscript": {
+      "en": "Enable JavaScript to switch languages and view the fixed scenarios.",
+      "zh-CN": "请启用 JavaScript 以切换语言并查看固定情景。"
+    },
+    "nav.home": {
+      "en": "Overview",
+      "zh-CN": "概览"
+    },
+    "nav.run-model": {
+      "en": "Run model",
+      "zh-CN": "运行模型"
+    },
+    "nav.methods": {
+      "en": "Model and sources",
+      "zh-CN": "模型与来源"
+    },
+    "layout.skip": {
+      "en": "Skip to main content",
+      "zh-CN": "跳至正文"
+    },
+    "layout.menu": {
+      "en": "Menu",
+      "zh-CN": "导航"
+    },
+    "layout.version": {
+      "en": "Model version",
+      "zh-CN": "模型版本"
+    },
+    "layout.contact": {
+      "en": "Contact",
+      "zh-CN": "联系作者"
+    },
+    "layout.home.title": {
+      "en": "Cost–utility of Gem/Doce versus BCG",
+      "zh-CN": "Gem/Doce 与 BCG 的成本效用"
+    },
+    "layout.home.lead": {
+      "en": "This model compares the costs and quality-adjusted life-years (QALYs) of initial intravesical Gem/Doce and BCG from the Chinese healthcare-system perspective. It covers BCG-naïve patients with high-risk non-muscle-invasive bladder cancer and excludes very-high-risk disease.",
+      "zh-CN": "本工具从中国卫生系统视角，比较 BCG 初治（既往未接受 BCG）的高危非肌层浸润性膀胱癌患者初始接受 Gem/Doce 或 BCG 膀胱灌注后的成本与质量调整生命年（QALY），不包括极高危患者。"
+    },
+    "layout.home.start": {
+      "en": "Open model",
+      "zh-CN": "进入模型"
+    },
+    "layout.home.viewMethods": {
+      "en": "View model and sources",
+      "zh-CN": "查看模型与来源"
+    },
+    "layout.home.setting": {
+      "en": "Study setting",
+      "zh-CN": "研究设定"
+    },
+    "layout.home.perspective": {
+      "en": "Perspective",
+      "zh-CN": "分析视角"
+    },
+    "layout.home.china": {
+      "en": "Chinese healthcare system",
+      "zh-CN": "中国卫生系统"
+    },
+    "layout.home.horizon": {
+      "en": "Time horizon",
+      "zh-CN": "分析时限"
+    },
+    "layout.home.period": {
+      "en": "{years} years",
+      "zh-CN": "{years} 年"
+    },
+    "layout.home.discount": {
+      "en": "Annual discount rate",
+      "zh-CN": "年贴现率"
+    },
+    "layout.home.discountValue": {
+      "en": "{discount}% for costs and QALYs",
+      "zh-CN": "成本与 QALY 均为 {discount}%"
+    },
+    "layout.home.compare": {
+      "en": "Treatment strategies",
+      "zh-CN": "比较方案"
+    },
+    "layout.home.gem": {
+      "en": "Intravesical gemcitabine followed by docetaxel.",
+      "zh-CN": "膀胱内灌注吉西他滨，随后灌注多西他赛。"
+    },
+    "layout.home.bcg": {
+      "en": "Intravesical bacillus Calmette–Guérin.",
+      "zh-CN": "膀胱内灌注卡介苗。"
+    },
+    "layout.home.use": {
+      "en": "Parameters and scope",
+      "zh-CN": "可调参数与分析范围"
+    },
+    "layout.home.explore": {
+      "en": "Adjust the evidence scenario, BCG schedule, drug prices, willingness-to-pay threshold or conditional probability of direct RC after first HG recurrence. View costs, QALYs and incremental net monetary benefit per patient starting treatment.",
+      "zh-CN": "可调整比较证据、BCG 疗程、药价、支付意愿阈值及首次 HG 复发后直接 RC 的条件概率，查看每例患者的成本、QALY 和增量货币净收益。"
+    },
+    "layout.run.priceEdit": {
+      "en": "Edit unit prices",
+      "zh-CN": "编辑药品单价"
+    },
+    "layout.run.fileTitle": {
+      "en": "Parameters and results",
+      "zh-CN": "参数与结果文件"
+    },
+    "layout.run.toThreshold": {
+      "en": "Explore decision thresholds",
+      "zh-CN": "查看决策阈值"
+    },
+    "layout.run.read": {
+      "en": "Interpret these results",
+      "zh-CN": "解读当前结果"
+    },
+    "layout.run.jump": {
+      "en": "View current results",
+      "zh-CN": "查看当前结果"
+    },
+    "layout.threshold.price": {
+      "en": "Drug price thresholds",
+      "zh-CN": "药价阈值"
+    },
+    "layout.threshold.rc": {
+      "en": "Conditional RC",
+      "zh-CN": "条件 RC"
+    },
+    "layout.threshold.edit": {
+      "en": "Adjust drug prices and WTP",
+      "zh-CN": "调整药价与 WTP"
+    },
+    "layout.backModel": {
+      "en": "Edit model settings",
+      "zh-CN": "编辑模型设置"
+    },
+    "layout.interp.current": {
+      "en": "Current comparison",
+      "zh-CN": "当前比较结果"
+    },
+    "layout.interp.direction": {
+      "en": "Reading the differences",
+      "zh-CN": "理解三项增量"
+    },
+    "layout.interp.cost": {
+      "en": "Incremental cost",
+      "zh-CN": "增量成本"
+    },
+    "layout.interp.costText": {
+      "en": "In the model, ΔCost < 0 means lower direct medical costs for initial Gem/Doce than for initial BCG; ΔCost > 0 means higher costs.",
+      "zh-CN": "模型中，ΔCost < 0 表示初始 Gem/Doce 的直接医疗成本低于初始 BCG；ΔCost > 0 表示成本更高。"
+    },
+    "layout.interp.qaly": {
+      "en": "Incremental QALYs",
+      "zh-CN": "增量 QALY"
+    },
+    "layout.interp.qalyText": {
+      "en": "ΔQALY > 0 means higher modeled QALYs for initial Gem/Doce than for initial BCG; ΔQALY < 0 means lower QALYs. Cost savings can coincide with a loss of QALYs.",
+      "zh-CN": "模型中，ΔQALY > 0 表示初始 Gem/Doce 的 QALY 高于初始 BCG；ΔQALY < 0 表示更低。费用节省可能伴随 QALY 损失。"
+    },
+    "layout.interp.inmb": {
+      "en": "Incremental net monetary benefit",
+      "zh-CN": "增量货币净收益"
+    },
+    "layout.interp.evidence": {
+      "en": "How the evidence scenario affects the estimate",
+      "zh-CN": "证据情景如何影响结果"
+    },
+    "layout.interp.evidenceText": {
+      "en": "Both scenarios use the same Garman Gem/Doce curve. They estimate the BCG curve from different studies, which can change the modeled QALY difference and the net monetary benefit at the selected WTP.",
+      "zh-CN": "两种比较证据情景使用同一条 Garman 的 Gem/Doce 曲线，但依据不同研究推算 BCG 曲线。因此，模型估计的 QALY 差值及所选 WTP 下的货币净收益可能随情景改变。"
+    },
+    "layout.methods.scope": {
+      "en": "Model population and perspective",
+      "zh-CN": "模型人群与分析视角"
+    },
+    "layout.methods.time": {
+      "en": "Time horizon and discounting (Table S3C)",
+      "zh-CN": "分析时限与贴现率（表 S3C）"
+    },
+    "layout.versionNumber": {
+      "en": "{version}",
+      "zh-CN": "{version}"
+    },
+    "layout.home.study": {
+      "en": "Study manuscript",
+      "zh-CN": "研究出处"
+    },
+    "layout.run.definitions": {
+      "en": "Outcome definitions and interpretation",
+      "zh-CN": "指标定义与解读"
+    },
+    "layout.run.priceValues": {
+      "en": "Gem/Doce {gem} CNY/instillation · BCG {bcg} CNY/120 mg",
+      "zh-CN": "Gem/Doce {gem} 元/次 · BCG {bcg} 元/120 mg"
+    },
+    "scenario.gemPreset": {
+      "en": "Gemcitabine source",
+      "zh-CN": "吉西他滨来源"
+    },
+    "scenario.bcgPreset": {
+      "en": "BCG price source",
+      "zh-CN": "BCG 药价来源"
+    },
+    "scenario.settings": {
+      "en": "{evidence} · BCG{plan} · {years} years · {rate}% annual discount · WTP {wtp} CNY/QALY",
+      "zh-CN": "{evidence} · BCG{plan} · {years} 年 · 年贴现率 {rate}% · WTP {wtp} 元/QALY"
+    },
+    "scenario.prices": {
+      "en": "Gem/Doce {gem} CNY/instillation ({gemPreset}) · BCG {bcg} CNY/{dose} mg ({bcgPreset}) · Direct RC after first HG recurrence: Gem/Doce {gemRC}%, BCG {bcgRC}%",
+      "zh-CN": "Gem/Doce {gem} 元/次（{gemPreset}）· BCG {bcg} 元/{dose} mg（{bcgPreset}）· 首次 HG 复发后直接 RC：Gem/Doce {gemRC}%，BCG {bcgRC}%"
+    },
+    "scenario.correctInput": {
+      "en": "Edit input",
+      "zh-CN": "修正输入"
+    }
+  }
+}
