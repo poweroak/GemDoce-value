@@ -26,18 +26,3 @@ Daqing Oilfield General Hospital, China
 联系单位：大庆油田总医院，中国。
 
 </details>
-
-<details>
-<summary>Run locally / 本地运行</summary>
-
-Place the website files in a folder named `GemDoce-value`. From its parent directory, run:
-
-将网页文件放入名为 `GemDoce-value` 的文件夹，在其上一级目录运行：
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [http://127.0.0.1:8000/GemDoce-value/](http://127.0.0.1:8000/GemDoce-value/).
-
-</details>
